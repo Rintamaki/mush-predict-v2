@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-21",
+  "last_updated": "2026-11-22",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,18 +96,47 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Client Resource Coordinator",
-          "state": "NY",
+          "title": "Technical Trainer Fire Detection Systems",
+          "state": "MA",
           "segment": "Schools",
           "tags": [
             "Schools",
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
         },
         {
-          "title": "Fire Suppression Service Technician",
+          "title": "Plant Lean Leader",
+          "state": "PA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "PSA Service Sales Representative - FIRE",
+          "state": "CO",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Commercial Security Products Senior Technical Support Engineer - Hybrid",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Sr Field Service Technician",
           "state": "",
           "segment": "Schools",
           "tags": [
@@ -115,71 +144,174 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
         },
         {
-          "title": "Commercial Account Executive",
-          "state": "WA",
+          "title": "EHS Specialist",
+          "state": "AZ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
         },
         {
-          "title": "Fire Alarm Engineer - Security Systems Technician 3",
+          "title": "HVAC Project Manager 2",
           "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Metro Market Customer Operations Associate",
-          "state": "",
-          "segment": "Schools",
+          "segment": "University",
           "tags": [
-            "Schools",
-            "Healthcare",
             "University"
           ],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
         },
         {
-          "title": "Manager, Factory Product Engineering \u2013 Water- Cooled Chillers",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "HVAC Service Technician Journeyman",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Fire Detection Service Technician",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Team Lead, Fire Service Schedule & Dispatch",
+          "title": "Production Engineering Co-Op",
           "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
         },
         {
-          "title": "Fire Alarm Inspector",
+          "title": "Fire Detection Service Technician",
+          "state": "IL",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Security Customer Technical Support Representative",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fire Sprinkler Inspector",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fire Detection Service Technician",
+          "state": "OH",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Security Service Technician",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fire Suppression Service Technician",
+          "state": "GA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fire Sprinkler Inspector 2",
+          "state": "FL",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "HVAC Service Mechanic (un)",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "HVAC Controls System Designer - Graphics/UI",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Controls Systems Technician 2",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Data Center Mech Svc Tech Jrny (un)",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Electrical Engineer",
+          "state": "PA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fire Suppression Service Technician",
+          "state": "OR",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Controls Service Technician (union)",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "HVAC Controls Systems Engineering Supervisor",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fitter Welder - Weekend Shift",
           "state": "TX",
           "segment": "Schools",
           "tags": [
@@ -187,7 +319,39 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Mechanical Project Team Leader, HVAC",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "HVAC Service Sales Representative",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Quality Supervisor",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Fire Detection Systems Technician 4",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-22"
         }
       ],
       "patents": [],
@@ -198,7 +362,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -299,22 +463,148 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Mechanical Field Service Lead",
-          "state": "NC",
+          "title": "Controls Project Manager",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-21"
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Commercial HVAC Installation Technician",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Store Team Leader",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Assistant Material Planner",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Manufacturing Engineer - 2nd Shift",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Customer Sales Associate",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Inside Sales Representative-Life Science Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "ISC Leader - Noblesville",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Services Account Manager",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Vice President Engineering & Technology Thermo King Americas",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Picker/Packer/Palletizer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Project Manager - Controls",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Contracting Project Manager",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Project Manager - Controls",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Team Leader I",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "ISC Leader - Noblesville",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Services Account Manager",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Manufacturing Engineer - 2nd Shift",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Picker/Packer/Palletizer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Contracting Project Manager",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
         },
         {
           "title": "Production Supervisor-2nd shift",
           "state": "NJ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "2027 Accounting and Finance Intern",
-          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -357,13 +647,6 @@
         {
           "title": "Receiving Material Handler - 1st Shift",
           "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "2027 Accounting and Finance Intern",
-          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -376,20 +659,6 @@
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Production Supervisor-2nd shift",
-          "state": "NJ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Service Controls Technician - Tempe, AZ",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
           "title": "Area Service Manager - Newport News",
           "state": "VA",
           "segment": "Other",
@@ -397,121 +666,22 @@
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Control System Engineer",
-          "state": "TX",
+          "title": "Production Supervisor-2nd shift",
+          "state": "NJ",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Inside Sales Representative-Life Science Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Packager-2",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Sr. Control Systems Engineer",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Materials Team Lead - P5, 2nd Shift",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Union HVAC Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Commercial HVAC Service Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Senior HVAC/Controls Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Senior Service HVAC Controls Technician - Brea, CA",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Electrical Engineering Intern",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Service Coordinator II",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Service Coordinator II",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Commercial HVAC Installation Technician",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Turnkey Project Superintendent",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
         }
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [
-        {
-          "source": "google_news",
-          "title": "Carrier - Climate and Energy Systems - yespress.io",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE5icmQ0TjF1TWN6bGFMRklwcHZjV29xbmVScHF5MnhzSmNRRVNTdnBTMkNscE9UYjRHWkR0QmUtcjM?oc=5\" target=\"_blank\">Carrier - Climate and Energy Systems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5icmQ0TjF1TWN6bGFMRklwcHZjV29xbmVScHF5MnhzSmNRRVNTdnBTMkNscE9UYjRHWkR0QmUtcjM?oc=5",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT"
-        }
-      ],
+      "newsArticles": [],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -572,8 +742,36 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Senior Service Account Executive - Controls & Building Automation",
-          "state": "OH",
+          "title": "DDC Controls Technician Intern",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Boiler Operator \u2013 Weekend Night Shift",
+          "state": "WA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "DDC Controls Technician Intern",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "DDC Controls Technician Intern",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Account Executive",
+          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -581,6 +779,13 @@
         {
           "title": "Administrative Assistant",
           "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Energy/Utility Data Specialist",
+          "state": "WA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -602,13 +807,6 @@
           "postedDate": "2026-11-19"
         },
         {
-          "title": "Project Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
-        },
-        {
           "title": "Utility Integration Specialist",
           "state": "",
           "segment": "Other",
@@ -617,13 +815,6 @@
         },
         {
           "title": "Senior Construction Project Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Senior Project Manager - Solar PV & BESS",
           "state": "",
           "segment": "Other",
           "tags": [],
@@ -759,27 +950,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-01"
-        },
-        {
-          "title": "Senior Electrical Engineer - Mission Critical Power Systems",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-01"
-        },
-        {
-          "title": "Solar Electrician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-01"
-        },
-        {
-          "title": "Solar Electrician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-01"
         }
       ],
       "patents": [],
@@ -787,16 +957,16 @@
       "newsArticles": [
         {
           "source": "google_news",
-          "title": "Roseburg Urban Sanitary Authority and Ameresco to Host Ribbon Cutting Celebrating Energy Infrastructure Project - Yahoo Finance",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmNOQjZxeGt3b0k4ZWZZcEllTWpwRnZhYnJTc0FZdGo0OWIyRXlZRkJjNllCRXRPVjlEZU1Rb2tNR05KdmJQOWRFdm9WYjJHbGI4dmlpUFpPQkVpY3I2WkJkdF9pdWQ5WEtMTTRPTy1HNnF1QUMySzBKTzJFUE94WHVVWkRwX21tQnpkM1g3dnprZ0ZMejd1TDlFd244WC1h?oc=5\" target=\"_blank\">Roseburg Ur",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmNOQjZxeGt3b0k4ZWZZcEllTWpwRnZhYnJTc0FZdGo0OWIyRXlZRkJjNllCRXRPVjlEZU1Rb2tNR05KdmJQOWRFdm9WYjJHbGI4dmlpUFpPQkVpY3I2WkJkdF9pdWQ5WEtMTTRPTy1HNnF1QUMySzBKTzJFUE94WHVVWkRwX21tQnpkM1g3dnprZ0ZMejd1TDlFd244WC1h?oc=5",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT"
+          "title": "Ameresco and Roseburg Urban Sanitary Authority Complete $1M Solar and Battery Storage Project in Oregon - citybiz",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdHZfT0JPOUtCVEgxdjZUVkpZa1ZqdEJKQXFFYnZzY19RUmlxRDd5eEo1OXByVVZ0aXcxME5vTjAyNFZyZjlIb2RHNDh2cmVWZm5QeWlIR3NnZ3g3S09nQWZPOTFndTZCaG9JYnc0YzEydFp4RkZrbmcyMmxPRUtyNkhhZE5pVHNnZ05LVl9iUlc1S2l4NkVaVlNxZ05PUE1vOUxWczlHalpYYjdmd0FQSVJHRUdLMTBwaz",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdHZfT0JPOUtCVEgxdjZUVkpZa1ZqdEJKQXFFYnZzY19RUmlxRDd5eEo1OXByVVZ0aXcxME5vTjAyNFZyZjlIb2RHNDh2cmVWZm5QeWlIR3NnZ3g3S09nQWZPOTFndTZCaG9JYnc0YzEydFp4RkZrbmcyMmxPRUtyNkhhZE5pVHNnZ05LVl9iUlc1S2l4NkVaVlNxZ05PUE1vOUxWczlHalpYYjdmd0FQSVJHRUdLMTBwazRRM2V5X2luVGJwVjMwNG1yWDU3eFgzN0FJOVR1b1U?oc=5",
+          "published": "Wed, 14 Oct 2026 07:00:00 GMT"
         },
         {
           "source": "google_news",
-          "title": "Roseburg Urban Sanitary Authority and Ameresco Celebrate Completion of Energy Infrastructure Project - Financial Times",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW5hbW9lWTMxMHY5dDB5bXVVUVNhVHlIOXozMWJKajBreEFFcGtNSWdzOGdfUV84YThVWDZMRjBlbFNSWEVpeWhzeWZhV25LS1R1TDNhS3c0dEQ5UFVGaVNmVFd5M2hqZ1FaOUhiY3IzODFoTlpDSXdCYWFZZGxVSG94aWozWV95a1BLdV8ydGhjZ0VhTDNmRFByMF84d3otLTFOTkRR?oc=5\" target=\"_blank\">Ros",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQW5hbW9lWTMxMHY5dDB5bXVVUVNhVHlIOXozMWJKajBreEFFcGtNSWdzOGdfUV84YThVWDZMRjBlbFNSWEVpeWhzeWZhV25LS1R1TDNhS3c0dEQ5UFVGaVNmVFd5M2hqZ1FaOUhiY3IzODFoTlpDSXdCYWFZZGxVSG94aWozWV95a1BLdV8ydGhjZ0VhTDNmRFByMF84d3otLTFOTkRR?oc=5",
+          "title": "Roseburg Urban Sanitary Authority and Ameresco Celebrate Completion of Energy Infrastructure Project - Business Wire",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX0xfSF9EOVlOMlZPTlU2MGxPU3pKYWJCdGRfX1VPUnJ4WlJqQWZ4eEN1MHhYVTRqUjIyYkFrMGxsRWw0Ti1zN2JCN1FvZ2Y3OWI1TmtqbmVUckV0VlZGRkRSNVZGUnEzQVBoZjNfRlhaRGxFWFV3dmpqMm1ycW9CMlpCNHN3WEU5VVlXN3BiV294X2xPZGdRLUxvQnNjN2R2NmpoVjBYT2F0MVkwZXZ0NGt1VUZYNjMtaz",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX0xfSF9EOVlOMlZPTlU2MGxPU3pKYWJCdGRfX1VPUnJ4WlJqQWZ4eEN1MHhYVTRqUjIyYkFrMGxsRWw0Ti1zN2JCN1FvZ2Y3OWI1TmtqbmVUckV0VlZGRkRSNVZGUnEzQVBoZjNfRlhaRGxFWFV3dmpqMm1ycW9CMlpCNHN3WEU5VVlXN3BiV294X2xPZGdRLUxvQnNjN2R2NmpoVjBYT2F0MVkwZXZ0NGt1VUZYNjMtazlRSDhidEN6YjZTMTduLWpfNEtHd21jS2VaYnBwUXRhUmJnR0dwaGttUjZoVjQ4YXZvREZR?oc=5",
           "published": "Wed, 14 Oct 2026 07:00:00 GMT"
         }
       ],
@@ -805,7 +975,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -874,46 +1044,102 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Downstream Planning Leader",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Downstream Planning Leader",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-20"
-        },
-        {
-          "title": "Quotation Specialist",
+          "title": "Project Engineer",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-20"
+          "postedDate": "2026-11-22"
         },
         {
-          "title": "Field Service Representative - Secure Power/Electronic",
+          "title": "Global Supplier Manager",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-20"
+          "postedDate": "2026-11-21"
         },
         {
-          "title": "Upstream Flow Controller",
-          "state": "TX",
+          "title": "Engineer II, Mechanical Systems Design",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-20"
+          "postedDate": "2026-11-21"
         },
         {
-          "title": "Head of Industrial Design NAM",
+          "title": "Strategic Account Manager - Home Builders",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Global Supplier Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Production Supervisor - Night Shift",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Senior Contract Manager",
           "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-20"
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Power Generation - Business Development Leader",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Power Lab Engineer",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Health & Safety Manufacturing Manager II",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Process Automation Client Sales Executive",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Area Channel Manager",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Area Channel Manager",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Mechanical Engineering Co-op",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
         }
       ],
       "patents": [],
@@ -924,7 +1150,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1119,7 +1345,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1178,7 +1404,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1213,6 +1439,13 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Project Manager II",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
         {
           "title": "Code Enforcement Officer",
           "state": "NY",
@@ -1256,20 +1489,6 @@
           "tags": [
             "Municipal"
           ],
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Administrative Assistant - Certified Payroll",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-13"
-        },
-        {
-          "title": "Outreach Specialist (Base plus Commission)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
           "postedDate": "2026-11-13"
         },
         {
@@ -1425,13 +1644,6 @@
           "postedDate": "2026-10-17"
         },
         {
-          "title": "Verification Specialist",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-13"
-        },
-        {
           "title": "Code Enforcement Officer",
           "state": "MI",
           "segment": "Other",
@@ -1451,6 +1663,22 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-10-10"
+        },
+        {
+          "title": "Senior Combination Building Inspector",
+          "state": "AZ",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-10-08"
+        },
+        {
+          "title": "Technical Aide",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-10-04"
         }
       ],
       "patents": [],
@@ -1476,7 +1704,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1529,7 +1757,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1618,7 +1846,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1795,15 +2023,209 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Mfg. Maintenance Tech II/III",
+          "title": "Control Solutions Group, Inc.",
+          "state": "NY",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Control Solutions Group, Inc.",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Control Solutions Group, Inc.",
+          "state": "NY",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Control Solutions Group, Inc.",
+          "state": "NY",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "IT Help Desk Team Lead",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Purchasing Card Coordinator",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "PPM Confined Space Attendant - (ROWAN); 8.5",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Commercial Facilities Maintenance Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Service Coordinator",
+          "state": "MA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "General Maintenance Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Facility Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Division Manager - Oklahoma",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Production Control Clerk (DOT)",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Plumber / General Maintenance Tech",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Maintenance Helper (FDIC)",
+          "state": "VA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Configuration & Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Test/Software Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Engineering Intern",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Electrical Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Accountant",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Jr. Buyer",
           "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
         },
         {
-          "title": "PPM Helper (GRAPELAND) 8.2",
-          "state": "TX",
+          "title": "FPGA Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Electrical Engineer",
+          "state": "IL",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -1816,193 +2238,8 @@
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Southern Industrial Constructors, Inc.",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "DeBra-Kuempel Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Government Services, Inc.",
-          "state": "FL",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Government Services, Inc.",
-          "state": "VA",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "DeBra-Kuempel Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Government Services, Inc.",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "MOR PPM, Inc.",
+          "title": "PPM Helper (GRAPELAND) 8.2",
           "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "MOR PPM, Inc.",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Shambaugh & Son, L.P.",
-          "state": "MA",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Contra Costa Electric, Inc.",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Ohmstede Ltd.",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Morley-Moss Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Estimator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Energy Manager",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Painter",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Fabrication Shop Administrative Assistant",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Combo Welder (RAL GENE BB)",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Maintenance Tech",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Safety Manager, Maryville, TN",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Assistant Project Manager",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "HVAC Service Technician IV-V",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Safety Specialist",
-          "state": "GA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -2031,7 +2268,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2084,7 +2321,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2157,7 +2394,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2195,7 +2432,15 @@
       ],
       "contractAwards": [],
       "activeBids": [],
-      "jobPostings": [],
+      "jobPostings": [
+        {
+          "title": "Production Team Member",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-14"
+        }
+      ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [],
@@ -2204,7 +2449,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2258,6 +2503,97 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Electrical Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Mechanical Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Administrative Assistant - Part Time",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Mechanical Engineer",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
           "title": "Construction Manager - CMTA Energy Solutions",
           "state": "",
           "segment": "Other",
@@ -2293,115 +2629,25 @@
           "postedDate": "2026-11-20"
         },
         {
+          "title": "Construction Manager - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-20"
+        },
+        {
+          "title": "Construction Manager - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-20"
+        },
+        {
           "title": "Senior Electrical Engineer",
           "state": "OH",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-16"
-        },
-        {
-          "title": "Senior Electrical Engineer",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-14"
-        },
-        {
-          "title": "Electrical Designer",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-12"
-        },
-        {
-          "title": "Technology Designer",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-12"
-        },
-        {
-          "title": "Electrical Designer",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-11"
-        },
-        {
-          "title": "Senior Mechanical Engineer",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Senior Electrical Engineer",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "ICT Engineer / RCDD",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-09"
-        },
-        {
-          "title": "Plumbing Engineer Intern/Co-op Summer 2027",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-08"
-        },
-        {
-          "title": "Senior Mechanical Engineer",
-          "state": "OH",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-08"
-        },
-        {
-          "title": "Senior Electrical Engineer",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-08"
-        },
-        {
-          "title": "Electrical Design Engineer",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-07"
-        },
-        {
-          "title": "Electrical Design Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-07"
-        },
-        {
-          "title": "Electrical Design Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-07"
-        },
-        {
-          "title": "Electrical Design Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-07"
         }
       ],
       "patents": [],
@@ -2427,7 +2673,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2462,6 +2708,76 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Project Engineer 1",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Safety Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Sales Support Specialist",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Project Manager - Special Projects",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Safety Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "QA/QC Professional",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Purchasing Agent",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Service Journeyman - HVAC",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Contract Specialist",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Service Coordinator",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
         {
           "title": "Senior Safety Manager",
           "state": "OH",
@@ -2526,20 +2842,6 @@
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Project Accountant",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Commissioning Lead",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
           "title": "Safety Coordinator",
           "state": "OH",
           "segment": "Other",
@@ -2568,6 +2870,20 @@
           "postedDate": "2026-11-21"
         },
         {
+          "title": "Commissioning Lead",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "HR Business Partner",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
           "title": "Project Executive",
           "state": "PA",
           "segment": "Other",
@@ -2589,85 +2905,15 @@
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Project Manager",
-          "state": "WA",
+          "title": "Senior Estimator",
+          "state": "PA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
         },
         {
-          "title": "Special Projects Manager",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Project Engineer",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Project Accountant",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Service Account Manager",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Estimator II",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Project Manager",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Senior Design Engineer",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Business Development Lead",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Senior Safety Coordinator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Safety Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Project Manager",
-          "state": "AZ",
+          "title": "Project Manager - Special Projects",
+          "state": "PA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
@@ -2696,7 +2942,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-17545",
+          "id": "construction-1460",
           "title": "Punch List: Maryland awards demo contract on $4B Key Bridge rebuild",
           "agency": "Construction Dive",
           "type": "Construction Project",
