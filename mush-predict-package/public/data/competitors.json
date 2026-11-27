@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-27",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,166 +96,206 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Manufacturing Technician",
+          "title": "Principal Development Engineer - Sustainable Infrastructure",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Salesforce Application Support Administrator",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Front-Line Lean Leader",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Fire Suppression Service Technician",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Truck Based Industrial Mechanic (union) AMARILLO, TX",
+          "state": "TX",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Fire Sprinkler Inspector IV",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Retail Security Systems Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Fire Alarm Technician - Schenectady, NY",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Security Service Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Truck Based Mechanic (un)",
+          "state": "VA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Life Safety Systems Exec",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Control Systems Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Complex Security & Fire Service Technician",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Controls Project Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Service Mechanic (un)",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Controls Systems Team Lead",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Assembler (Shift 1)",
+          "state": "TX",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Security Systems Installer (union)",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Fire Detection Systems Installer",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Fire Detection Systems Design Engineer",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Buyer",
           "state": "AZ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "HVAC Controls Project Manager 3",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "HVAC Building Systems Sales Manager",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "HVAC Sales Manager",
-          "state": "CA",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Director, Marketing - HVAC & Controls",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Controls Lead Systems Specialist 4",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Director Procurement - Indirect",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Building Automation Systems Project Manager",
-          "state": "MI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Pharmaceutical Construction Project Manager",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Training Manager",
-          "state": "FL",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Remote Technical Sales Account Manager (TSAM)",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Business Development Executive, Major Projects",
-          "state": "MA",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         },
         {
           "title": "Sr. Business Intelligence Analyst",
-          "state": "WI",
+          "state": "AZ",
           "segment": "Schools",
           "tags": [
             "Schools",
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         },
         {
-          "title": "Project Executive - Sustainable Infrastructure",
-          "state": "CA",
+          "title": "Ld Field Services Technician",
+          "state": "NC",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         },
         {
-          "title": "Senior Mechanical Product Engineer (onsite)",
-          "state": "PA",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Technical Sales Account Manager",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Senior Executive Recruiter",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Controls Project Manager",
+          "title": "Plant Production Planner",
           "state": "",
           "segment": "Schools",
           "tags": [
@@ -263,57 +303,7 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Senior Sales Engineer | Retail RFID Solutions",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Data Center Technology & Ecosystems Senior Program Manager",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Digital Solutions Partner Sales Executive",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Principal Power Electronics Eng (onsite)",
-          "state": "PA",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Modeling Engineer",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Controls Application Engineer I",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         }
       ],
       "patents": [],
@@ -324,7 +314,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -338,7 +328,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -377,7 +367,7 @@
           "state": "NY",
           "segment": "Municipal",
           "agency": "General Services Administration",
-          "description": "IGF::OT::IGF FOR OTHER FUNCTIONS  GSA R2 2016 NYC ESPC PROJECT FOR 10 FEDERAL BUILDINGS. THE PROJECT CONSISTS OF THE INSTALLATION OF 98 ENER"
+          "description": "IGF::OT::IGF FOR OTHER FUNCTIONS GSA R2 2016 NYC ESPC PROJECT FOR 10 FEDERAL BUILDINGS. THE PROJECT CONSISTS OF THE INSTALLATION OF 98 ENERG"
         },
         {
           "date": "2024-06-14",
@@ -439,6 +429,118 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Senior Data Scientist",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Intern-Technician",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Yard Dog Operator Truck Driver",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Continuous Improvement/Change Agent - 1st shift",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Manufacturing Engineering Intern",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Controls Algorithm Engineer",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "HVAC Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "2nd Class Welder",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "2nd Class Welder",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Mechanical Manufacturing Technician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Mechanical Manufacturing Technician - 2nd Shift",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Electrical Manufacturing Technician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "2nd Class Welder",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Electrician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Structural Fitter - 2nd Shift",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Manufacturing Engineering Intern",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
           "title": "Account Executive, Energy Optimization",
           "state": "",
           "segment": "Other",
@@ -476,6 +578,20 @@
         {
           "title": "HVAC Service Technician",
           "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Customer Sales Associate",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Account Executive, Energy Optimization",
+          "state": "MA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
@@ -521,132 +637,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Service Logistics Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Service Logistics Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Service Logistics Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Service Logistics Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Service Logistics Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Retail Operations Leader",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Account Executive, Energy Optimization",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Sales Leader",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Service Logistics Manager",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Retail Operations Leader",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Retail Operations Leader",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Retail Operations Leader",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Retail Operations Leader",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Embedded SW Engineer",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "2027 Technical Sales Intern - Services",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Customer Sales Associate",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "HVAC Field Service Technician Apprentice",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Project Superintendent",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
         }
       ],
       "patents": [],
@@ -665,7 +655,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -679,7 +669,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -740,7 +730,21 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Account Executive",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
           "title": "Energy Engineer/Project Developer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Electrical Controls and Communications Systems Engineer",
           "state": "",
           "segment": "Other",
           "tags": [],
@@ -873,13 +877,6 @@
           "postedDate": "2026-11-19"
         },
         {
-          "title": "Vice President - Military Housing",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-18"
-        },
-        {
           "title": "Facilities Manager - Boiler and Chiller Plant",
           "state": "WA",
           "segment": "Schools",
@@ -909,6 +906,17 @@
           "postedDate": "2026-11-15"
         },
         {
+          "title": "Project Development Engineer",
+          "state": "OR",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-13"
+        },
+        {
           "title": "Account Executive",
           "state": "",
           "segment": "Other",
@@ -935,27 +943,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-11"
-        },
-        {
-          "title": "Corporate Compliance Coordinator",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-11"
-        },
-        {
-          "title": "Electrical Maintenance Technician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-11"
-        },
-        {
-          "title": "Solar Electrician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-04"
         }
       ],
       "patents": [],
@@ -981,13 +968,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMERyXzg4M25FLVVPYnhMeEN4NW1rRnpKZy1qZ3JwODViS3dfQV9TVllIQlFwM2NYeXJVbTdvcU9Sd0laemhjamUxVUozUG1zZXl4WlkyWl9aczJqM0VUMDZqNzhZOVhiVE5uUFdnc2M1clFDSlhJUUxSVUo4MGcwQk4xZXNXcFp0Qmt2cHNQWTQ3Tkg5THV0RWdNcktIRGI2YUM0RTAzbWxCOW1wT2gxNERSUFotZlplVD",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMERyXzg4M25FLVVPYnhMeEN4NW1rRnpKZy1qZ3JwODViS3dfQV9TVllIQlFwM2NYeXJVbTdvcU9Sd0laemhjamUxVUozUG1zZXl4WlkyWl9aczJqM0VUMDZqNzhZOVhiVE5uUFdnc2M1clFDSlhJUUxSVUo4MGcwQk4xZXNXcFp0Qmt2cHNQWTQ3Tkg5THV0RWdNcktIRGI2YUM0RTAzbWxCOW1wT2gxNERSUFotZlplVDZ0UWxpcGc3MV9oR1hxZDctR1JxZTR5Y3ppdGgxZmpxZDlIX2I0V3F4d2ZrZmpGRkE5N2ZsTVBVOUtjQlpXQmhHY3k?oc=5",
           "published": "Wed, 07 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Budderfly to invest $500M to finance and operate municipal energy upgrades - Utility Dive",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5\" ",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5",
-          "published": "Fri, 20 Nov 2026 16:39:30 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -995,7 +975,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1009,7 +989,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1078,89 +1058,130 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Strategic Account Manager - Home Builders",
-          "state": "GA",
+          "title": "Category Buyer",
+          "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         },
         {
-          "title": "Territory Account Executive",
-          "state": "PA",
+          "title": "Expert, Process Quality Lead",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         },
         {
-          "title": "Senior Engineer I, Technical Customer Care",
+          "title": "Technical Lead, Power Systems Projects",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Business Intelligence Architect",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Product Security Engineer II",
           "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-11-26"
+          "postedDate": "2026-11-27"
         },
         {
-          "title": "Principal Consultant, Electrification Advisory",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Engineer II, Software",
+          "title": "Business Intelligence Architect",
           "state": "TX",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
         },
         {
-          "title": "Industrial Territory Sales Engineer",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "HR Business Partner",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Drives Business Development & Growth Leader",
-          "state": "NC",
-          "segment": "Schools",
-          "tags": [
-            "Schools"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "CFO, SE Ventures",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Senior Systems Engineering, Power System",
+          "title": "Chief Systems Architect",
           "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
         },
         {
-          "title": "Principal Consultant, Electrification Advisory",
-          "state": "FL",
+          "title": "Senior Power Application Engineer",
+          "state": "MA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
         },
         {
-          "title": "Business Transformation Lead",
+          "title": "Account Executive \u2013 Security Sales",
           "state": "TX",
           "segment": "Other",
           "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Senior Turbomachinery Application Engineer",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Sr. Software Solution Architect",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Operations Data Privacy Lead",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Sustainability Leadership Program - 2027",
+          "state": "CO",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Training Coordinator",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Sustainability Leadership Program - 2027",
+          "state": "MA",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Sustainability Leadership Program - 2027",
+          "state": "",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Sustainability Leadership Program - 2027",
+          "state": "",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
           "postedDate": "2026-11-26"
         }
       ],
@@ -1172,7 +1193,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1186,7 +1207,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1357,15 +1378,7 @@
         }
       ],
       "activeBids": [],
-      "jobPostings": [
-        {
-          "title": "Senior Maintenance Operations Manager Mobility Customer Services",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        }
-      ],
+      "jobPostings": [],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
@@ -1378,10 +1391,38 @@
         },
         {
           "source": "google_news",
+          "title": "Sustainability excellence in hospitals - Siemens Healthineers",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxObGFhRi1mZnctTDZ4aTRnN2dPYnpmdktDeHVIODh2RVFobWRsVGlod0xtenhjS0R6YnNfVm1sRjYzUXhsYURwYndtWVZOVUFIOTBBV0xVUkt1TExXZ1ZNQm92cFdIZ2ladkN3M0t2RkFmQjE3SktPWUNqNlg5emlXNHJDMHhhY0gzck9OaVF5a2s?oc=5\" target=\"_blank\">Sustainability excellence in hos",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGFhRi1mZnctTDZ4aTRnN2dPYnpmdktDeHVIODh2RVFobWRsVGlod0xtenhjS0R6YnNfVm1sRjYzUXhsYURwYndtWVZOVUFIOTBBV0xVUkt1TExXZ1ZNQm92cFdIZ2ladkN3M0t2RkFmQjE3SktPWUNqNlg5emlXNHJDMHhhY0gzck9OaVF5a2s?oc=5",
+          "published": "Fri, 27 Nov 2026 04:48:16 GMT"
+        },
+        {
+          "source": "google_news",
           "title": "Top 10: Building Energy Management Systems - Energy Digital Magazine",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4wdklzX0pBZl9GSUg3dlI2UUFRdU9OYTZCTmY3NDN5THFUYnJOd3A3YTZBNlpCN0hGLUJxR2pSQmtja1R2eTJnUkxEVi1UODAyYzZCb01hYUhnQnAxOGRFSFBMNjdMUEZNZHVGVEtXY0dpc0d6QlEtNDlDTXAzUQ?oc=5\" target=\"_blank\">Top 10: Building Energy Management Systems</a>&nbsp;&nbsp",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wdklzX0pBZl9GSUg3dlI2UUFRdU9OYTZCTmY3NDN5THFUYnJOd3A3YTZBNlpCN0hGLUJxR2pSQmtja1R2eTJnUkxEVi1UODAyYzZCb01hYUhnQnAxOGRFSFBMNjdMUEZNZHVGVEtXY0dpc0d6QlEtNDlDTXAzUQ?oc=5",
           "published": "Wed, 11 Nov 2026 13:39:26 GMT"
+        },
+        {
+          "source": "google_news",
+          "title": "Microgrid Energy Controllers Market To 2035: Renewable Integration and Software Platforms Fuel Growth - News and Statistics - IndexBox",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOajVrSmVYSEZEN1dVeE50SEFDdnh3RXp0bDhFWm5JMWhTYUlIMWNKOElVdWJjSWIxaEJrSzRRQUhDdWZsWUZ1R190UTVYZ3Y5OS00cUZSTUp4X24zRjRZWnh2M1RoQnZ2NlAxUkpCZEdUZUhPMDQyNkhFazRQS3NhYUtIdzFiX2N0NndYWnpQbFpxVkJMR0I1blJxUl84RGFCSEtNckFUVjZLTTRQNGV6TGRCa1dFR19IU1",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOajVrSmVYSEZEN1dVeE50SEFDdnh3RXp0bDhFWm5JMWhTYUlIMWNKOElVdWJjSWIxaEJrSzRRQUhDdWZsWUZ1R190UTVYZ3Y5OS00cUZSTUp4X24zRjRZWnh2M1RoQnZ2NlAxUkpCZEdUZUhPMDQyNkhFazRQS3NhYUtIdzFiX2N0NndYWnpQbFpxVkJMR0I1blJxUl84RGFCSEtNckFUVjZLTTRQNGV6TGRCa1dFR19IU1M3VUNteG1Gc0oyNHNIYUlkS21WdzlDZGkwMklBRnhXVk9QYzE5c0xxTnFzdw?oc=5",
+          "published": "Tue, 24 Nov 2026 14:06:04 GMT"
+        },
+        {
+          "source": "google_news",
+          "title": "Building Automation System Market Size, Share, Trends 2036 - Future Market Insights",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxONHUzZ3R1UHFZYU5yWmJLa2kxVE40MERUb0E1VzhQYWhRSnp1SllWaTY1WTRJTDBZN190QnBNdWFkQm9pRWphX090ZllER2M0YnJTLTV0bXJMUURtN1IyMHpPcFVVSFdHLVdFc2pqeHZ5dThrUG1zc0tfdzBQSmN4VnRPYXFJUQ?oc=5\" target=\"_blank\">Building Automation System Market Size, Share",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHUzZ3R1UHFZYU5yWmJLa2kxVE40MERUb0E1VzhQYWhRSnp1SllWaTY1WTRJTDBZN190QnBNdWFkQm9pRWphX090ZllER2M0YnJTLTV0bXJMUURtN1IyMHpPcFVVSFdHLVdFc2pqeHZ5dThrUG1zc0tfdzBQSmN4VnRPYXFJUQ?oc=5",
+          "published": "Thu, 29 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "source": "google_news",
+          "title": "Smart Building Market Size, Share & Growth Report [2034] - Fortune Business Insights",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0lHVktqbzZqcW1uZnRxUUVMbWdfVHc0WGs3Rlk3d0V3aEN6ZTlsZ1g4RnFoRFg5YkFtNVRkWlZFbTZxaUdva3JNVXJ0YXM5UUhQNHJrZlBScEdQVE5FeWVKa0l5dWE4ZUt3Wlp5QVkxcVdUNWw4NDJPSjJVMzhKQW1NTThBNkRScGNlOTJR?oc=5\" target=\"_blank\">Smart Building Market Size, Share &",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0lHVktqbzZqcW1uZnRxUUVMbWdfVHc0WGs3Rlk3d0V3aEN6ZTlsZ1g4RnFoRFg5YkFtNVRkWlZFbTZxaUdva3JNVXJ0YXM5UUhQNHJrZlBScEdQVE5FeWVKa0l5dWE4ZUt3Wlp5QVkxcVdUNWw4NDJPSjJVMzhKQW1NTThBNkRScGNlOTJR?oc=5",
+          "published": "Mon, 09 Nov 2026 08:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -1389,7 +1430,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1403,7 +1444,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1471,7 +1512,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1485,7 +1526,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1520,6 +1561,17 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Director of Design Engineering",
+          "state": "NY",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-11-26"
+        },
         {
           "title": "Project Accountant II",
           "state": "CA",
@@ -1564,6 +1616,15 @@
             "Municipal"
           ],
           "postedDate": "2026-11-14"
+        },
+        {
+          "title": "Civil Engineer Land Development",
+          "state": "CA",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-11-13"
         },
         {
           "title": "Senior Commercial Combination Inspector",
@@ -1709,41 +1770,18 @@
           "postedDate": "2026-10-17"
         },
         {
+          "title": "Code Enforcement Officer",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-10-16"
+        },
+        {
           "title": "Verification Specialist",
           "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-10-13"
-        },
-        {
-          "title": "Code Enforcement Officer",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-11"
-        },
-        {
-          "title": "Verification Aide",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-11"
-        },
-        {
-          "title": "Verification Aide",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-10"
-        },
-        {
-          "title": "Senior Combination Building Inspector",
-          "state": "AZ",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-10-08"
         }
       ],
       "patents": [],
@@ -1769,7 +1807,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1783,7 +1821,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1836,7 +1874,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1850,7 +1888,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1939,7 +1977,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1953,7 +1991,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2130,6 +2168,143 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Test/Software Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Civil Project Manager",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Hill York Service Company",
+          "state": "FL",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Rabalais Constructors, LLC",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Plumber Mechanic",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Commercial Facilities Maintenance Technician",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Clerk III (DOT)",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Performance Mechanical, Inc. - IT & OPERATIONAL TECHNOLOGY SUPPORT SPECIALIST",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Configuration & Design Engineer",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "FPGA Design Engineer, Entry to Early Career",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Configuration & Design Engineer",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "FPGA Design Engineer, Entry to Early Career",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Configuration & Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Test/Software Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Senior Electrical Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Senior Accountant",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Jr. Buyer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "FPGA Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Electrical Engineer",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
           "title": "Performance Mechanical, Inc.",
           "state": "CA",
           "segment": "Other",
@@ -2207,165 +2382,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Electronic Technician (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Plumber (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Laboratory Ventilation Manager (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Quality Control Manager (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Quality Control Inspector (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Task Order Manager (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Project Manager (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "HVAC Mechanic (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "High Voltage Electrician (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Planner/Estimator (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Electrician - NC Unlimited (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Technical Drawing Administrator (EPA - Research Triangle Park)",
-          "state": "NC",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Senior Project Manager - Mechanical Atlanta",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Sales Engineer - Life Safety & Security Systems",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Shipping / Mail Clerk Lead",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Trucking Logistics Manager",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-11-26"
         }
       ],
       "patents": [],
@@ -2384,7 +2400,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2398,7 +2414,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2444,7 +2460,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2458,7 +2474,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2495,15 +2511,6 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Engineer Senior_ENGE1I",
-          "state": "",
-          "segment": "University",
-          "tags": [
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
           "title": "Inside Sales Representative (Test)",
           "state": "",
           "segment": "Other",
@@ -2534,13 +2541,21 @@
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [],
+      "newsArticles": [
+        {
+          "source": "google_news",
+          "title": "OSU\u2019s energy plant fires up \u2013 3 years late and at least 100% over budget - The Business Journals",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1pFQVlmRGdDX0d5NG1Jc3ZDQkVaRHVRZHBicDRuOWJRcXNmbklrZU1tR1FJR1BJeDNFSk92V0dmMjJwWFpJVVFFcmpWNVJEbjNxNmhHT1ZuMjJkdkUzU1A3d2k2bndlTThsZHo3Qk1Cb1BZTG9KQjgzeTVnTHlHT21QWFcyM2g1SGxockRLTms0NGNZQkdB?oc=5\" target=\"_blank\">OSU\u2019s energy plant fire",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1pFQVlmRGdDX0d5NG1Jc3ZDQkVaRHVRZHBicDRuOWJRcXNmbklrZU1tR1FJR1BJeDNFSk92V0dmMjJwWFpJVVFFcmpWNVJEbjNxNmhHT1ZuMjJkdkUzU1A3d2k2bndlTThsZHo3Qk1Cb1BZTG9KQjgzeTVnTHlHT21QWFcyM2g1SGxockRLTms0NGNZQkdB?oc=5",
+          "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2554,7 +2569,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2601,7 +2616,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2615,7 +2630,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2669,8 +2684,22 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Senior Construction Administrator",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
           "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
           "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
@@ -2856,20 +2885,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-22"
-        },
-        {
-          "title": "Administrative Assistant - Part Time",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-22"
-        },
-        {
-          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-22"
         }
       ],
       "patents": [],
@@ -2888,7 +2903,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2902,7 +2917,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2937,6 +2952,76 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Travel Project Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Travel Senior Project Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "QA/QC Professional",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Division Safety Director",
+          "state": "WA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Shop Facilities Coordinator",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Shop Facilities Coordinator",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Project Engineer II",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Senior Project Manager - Mission Critical",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Senior Purchasing Agent",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
+        {
+          "title": "Senior Purchasing Agent",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-27"
+        },
         {
           "title": "Safety Manager - Service",
           "state": "AZ",
@@ -3071,77 +3156,7 @@
           "postedDate": "2026-11-23"
         },
         {
-          "title": "Senior Account Executive",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
           "title": "Service Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Technology Analyst - Manufacturing Technologies",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Project Engineer II",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Senior Solutions Analyst, Integrations",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Manager, Connectivity",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Design Engineer II",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Project Engineer II",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Senior Power BI Developer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Preconstruction Executive",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Associate Accountant - Payroll",
           "state": "CA",
           "segment": "Other",
           "tags": [],
@@ -3164,7 +3179,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-47843",
+          "id": "construction-41930",
           "title": "3 apartment projects start construction",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -3178,7 +3193,7 @@
           "segment": "Healthcare"
         },
         {
-          "id": "construction-47115",
+          "id": "construction-94202",
           "title": "DPR exec details how tech is changing healthcare builds",
           "agency": "Construction Dive",
           "type": "Construction Project",
