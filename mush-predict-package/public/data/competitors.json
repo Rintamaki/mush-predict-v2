@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,25 +96,112 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "HVAC Building Controls Systems Engineer",
+          "title": "Fire Alarm and Security Service Technician",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "HVAC Mechanical Systems Apprentice Technician",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Commercial HVAC Systems Specialist",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Test Lab Operator",
+          "title": "Commercial and Industrial HVAC Technician",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Security Field Project Manager, Data Centers",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Junior Data Center Mechanical Service Technician",
           "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-05"
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Assembler, 1st Shift",
+          "title": "Junior Data Center Mechanical Service Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "HVAC Mechanical Service Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Pharmaceutical Construction Project Manager",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Commercial HVAC Service Technician Journeyman",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Experienced Fire Alarm Inspector",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Commercial & Industrial HVAC Mechanic \u2013 Manufacturing",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Pharmaceutical Construction Project Executive",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "HVAC Mechanical Service Tech Svcmn",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Retail Security Systems Technician",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "HVAC Truck Based Service manager-Rio Grande Valley",
           "state": "TX",
           "segment": "Schools",
           "tags": [
@@ -122,78 +209,71 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Wrapper/ Skidder, 2nd Shift",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
+          "title": "Test Engineer II",
+          "state": "PA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Commercial Sales Account Executive",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Assembler, 2nd Shift",
+          "title": "Lean Specialist",
           "state": "TX",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "HR Generalist - Bilingual Spanish",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Commercial Account Executive",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Installation Coordinator",
-          "state": "FL",
           "segment": "Schools",
           "tags": [
             "Schools",
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Coil Builder, 2nd Shift",
+          "title": "FSC Technical Support Engineer (Remote with Travel)",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Sprinkler Fitter (union)",
           "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "HVAC Truck Based Chiller Mechanic (union)",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Controls Systems Technician",
+          "state": "WI",
           "segment": "Schools",
           "tags": [
             "Schools",
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Data Center Construction Project Executive",
+          "title": "HVAC Mechanical Service Tech Svcmn",
           "state": "TX",
-          "segment": "University",
-          "tags": [
-            "University"
-          ],
-          "postedDate": "2026-12-05"
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "BEST Technical Sales Trainee - Controls, Iowa",
+          "title": "Sprinkler Inspector 4",
           "state": "",
           "segment": "Schools",
           "tags": [
@@ -201,7 +281,69 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Security Service Technician",
+          "state": "NY",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Sprinkler Installer",
+          "state": "VA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Director Procurement - Indirect",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "HVAC Building Systems Sales Manager",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Fire Alarm Inspector",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Controls Systems Technician",
+          "state": "OH",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-06"
         }
       ],
       "patents": [],
@@ -220,7 +362,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -321,22 +463,148 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Service Technician",
+          "title": "Sr Controls Technician",
           "state": "CO",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "2027 Information Technology Intern",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "2027 Construction Project Management Intern",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Service Coordinator III",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Shipping Coordinator",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "2027 Information Technology Intern",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "2027 Information Technology Intern",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Sr Controls Technician",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "VP Sales, Building Energy Optimization",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Account Manager",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Electrical Manufacturing Associate",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Electrician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Trane Technical Co-op Student",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Warehouse Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Structural Designer",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Service Coordinator III",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "2027 Construction Project Management Intern",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Engineering Co-Op",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "2027 Information Technology Intern",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "VP Sales, Building Energy Optimization",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
         },
         {
           "title": "Circuiter",
           "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "HVAC Controls Service Technician",
-          "state": "FL",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
@@ -389,139 +657,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Witness Test & Development Engineer",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Regional Controls Engineer",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Modeling and Simulation Engineer II",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Senior Controls Technician - Automation & Controls Expert Services (ACES)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Applied Mechanics Intern",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "2027 Construction Project Management Intern",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Store Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Modeling and Simulation Engineer II",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Regional Controls Engineer",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Material Handler Greenhorn Warehouse",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Modeling and Simulation Engineer II",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Account Manager Supply",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Industrial Mechanic",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Fin Press Setup Operator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "CMS Expander Operator/Set up",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Witness Test & Development Engineer",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Industrial Electrician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Spinner",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Hairpin Machine Operator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
         }
       ],
       "patents": [],
@@ -532,7 +667,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -593,11 +728,18 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Solar Electrician",
+          "title": "Senior Account Executive",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-04"
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Journeyman Electrician - PV & BESS",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-05"
         },
         {
           "title": "Journeyman Electrician - BESS & PV",
@@ -635,10 +777,22 @@
           "postedDate": "2026-12-04"
         },
         {
-          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
+          "title": "Power Plant Specialist",
+          "state": "MA",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Construction Site Superintendent",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare",
+            "Municipal"
+          ],
           "postedDate": "2026-12-02"
         },
         {
@@ -796,13 +950,6 @@
         },
         {
           "source": "google_news",
-          "title": "Roseburg Urban Sanitary Authority and Ameresco to Host Ribbon Cutting Celebrating Energy Infrastructure Project - Business Wire",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMERyXzg4M25FLVVPYnhMeEN4NW1rRnpKZy1qZ3JwODViS3dfQV9TVllIQlFwM2NYeXJVbTdvcU9Sd0laemhjamUxVUozUG1zZXl4WlkyWl9aczJqM0VUMDZqNzhZOVhiVE5uUFdnc2M1clFDSlhJUUxSVUo4MGcwQk4xZXNXcFp0Qmt2cHNQWTQ3Tkg5THV0RWdNcktIRGI2YUM0RTAzbWxCOW1wT2gxNERSUFotZlplVD",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMERyXzg4M25FLVVPYnhMeEN4NW1rRnpKZy1qZ3JwODViS3dfQV9TVllIQlFwM2NYeXJVbTdvcU9Sd0laemhjamUxVUozUG1zZXl4WlkyWl9aczJqM0VUMDZqNzhZOVhiVE5uUFdnc2M1clFDSlhJUUxSVUo4MGcwQk4xZXNXcFp0Qmt2cHNQWTQ3Tkg5THV0RWdNcktIRGI2YUM0RTAzbWxCOW1wT2gxNERSUFotZlplVDZ0UWxpcGc3MV9oR1hxZDctR1JxZTR5Y3ppdGgxZmpxZDlIX2I0V3F4d2ZrZmpGRkE5N2ZsTVBVOUtjQlpXQmhHY3k?oc=5",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "source": "google_news",
           "title": "Budderfly to invest $500M to finance and operate municipal energy upgrades - Utility Dive",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5\" ",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5",
@@ -814,7 +961,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -881,7 +1028,36 @@
         }
       ],
       "activeBids": [],
-      "jobPostings": [],
+      "jobPostings": [
+        {
+          "title": "Quality Control Inspector - Second Shift",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Resource Planner - Protection, Controls and Automation team",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-05"
+        },
+        {
+          "title": "Senior Protection Relay Commissioning Specialist",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-05"
+        },
+        {
+          "title": "Senior Protection Relay Commissioning Specialist",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-05"
+        }
+      ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [],
@@ -890,7 +1066,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1099,7 +1275,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1131,6 +1307,22 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Building Automation Systems Tech - Houston, TX",
+          "state": "TX",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Energy Engineer_HVAC & Energy Performance- Houston, TX",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
         {
           "title": "Energy Specialist - High Point, NC",
           "state": "NC",
@@ -1188,7 +1380,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1224,6 +1416,27 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Commercial Building Inspector",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Outreach Specialist (Base plus Commission)",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Fire Inspector",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
           "title": "Energy Service Representative",
           "state": "CA",
           "segment": "Other",
@@ -1238,17 +1451,6 @@
           "postedDate": "2026-12-02"
         },
         {
-          "title": "Director of Design Engineering",
-          "state": "NY",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-11-26"
-        },
-        {
           "title": "Project Accountant II",
           "state": "CA",
           "segment": "Municipal",
@@ -1258,7 +1460,7 @@
           "postedDate": "2026-11-26"
         },
         {
-          "title": "Project Manager II",
+          "title": "Controls Project Manager II",
           "state": "",
           "segment": "Other",
           "tags": [],
@@ -1317,6 +1519,13 @@
             "Municipal"
           ],
           "postedDate": "2026-11-11"
+        },
+        {
+          "title": "Marketing Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-08"
         },
         {
           "title": "Business Development Manager",
@@ -1420,48 +1629,17 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-10-21"
-        },
-        {
-          "title": "Office Coordinator",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-18"
-        },
-        {
-          "title": "Permit Technician",
-          "state": "CA",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-10-18"
-        },
-        {
-          "title": "Senior Building Inspector",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-17"
         }
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [
-        {
-          "source": "google_news",
-          "title": "Bakersfield City Council approves $8M contract for energy savings construction at Water Resources building - KGET.com",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVXM5Y2xTbmdhSFdYNHc2RDJyQVZzMXBFOUJCMWFYNVNUN3QtX05YdFVrZ09Vek80UEk3SkU2cFhWZ3FBZ1hWelc0Zjh3cjBOaGVkbTZYaTdvZmNOZ2RpUkY3N3J3TDZpdHFOYm1zdTg5WjJwSUhTd2kzSl9vN3U3MHMwQ0xsUTdTUTc5Y2pBM0ptWnlGb01mb2l5bWMzZy1nSFBnNXAtVGdDS0IwMmRzMHZtdG1BSi1MVG",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVXM5Y2xTbmdhSFdYNHc2RDJyQVZzMXBFOUJCMWFYNVNUN3QtX05YdFVrZ09Vek80UEk3SkU2cFhWZ3FBZ1hWelc0Zjh3cjBOaGVkbTZYaTdvZmNOZ2RpUkY3N3J3TDZpdHFOYm1zdTg5WjJwSUhTd2kzSl9vN3U3MHMwQ0xsUTdTUTc5Y2pBM0ptWnlGb01mb2l5bWMzZy1nSFBnNXAtVGdDS0IwMmRzMHZtdG1BSi1MVGhZcVViZ0dqbHl1Umt0eEN6eFBRd01zcUloTC0yZXZLR0XSAeABQVVfeXFMTmVKMDU3TG1hbU5MVmxKSFpVdHdqSFFrS3pYZmM1ekJRMFpfbXhHMWxkSzV4dzNwVUl0c2pFaWRXdTcxUlRneG1zOFZDb2FjQmZ2MjdWWXNEYzBBaE1iU2lsV241MnZ4NlNuYmlnU2ljUU1veEJ1VjZlRTJpV0psN04zcTd5RThuMG5ucVVmZ2N4bmExSUpIcVJhV1ZzS2ZNNmZabHcybGJKSDRja3F2NGRObEl5WHlzY3ZHbXlycmJPZlhWTlUtMkk2dWVvTTdYdG9PTkUwajh1TTlINkVkbDU?oc=5",
-          "published": "Wed, 07 Oct 2026 07:00:00 GMT"
-        }
-      ],
+      "newsArticles": [],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1522,7 +1700,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1611,7 +1789,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1788,102 +1966,169 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Payroll Specialist",
-          "state": "TX",
+          "title": "Southern Industrial Constructors, Inc.",
+          "state": "NC",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Administrative Assistant",
-          "state": "TX",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Schmidt Electric Company, LLC",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "NJ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
+          "title": "FPGA Design Engineer, Entry to Early Career",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Aircond Corporation",
+          "title": "HVAC Technician",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Procurement Specialist",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Business Intelligence & Systems Analyst",
           "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Ardent Services, LLC",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Shambaugh & Son, L.P.",
+          "title": "Human Resources Generalist",
           "state": "",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "NJ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Services New York/New Jersey, Inc.",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
+          "title": "Commercial Facilities Maintenance Technician",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-05"
+          "postedDate": "2026-12-06"
         },
         {
-          "title": "Energy Management and Control Services, Inc.",
+          "title": "Industrial Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Industrial Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Industrial Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Industrial Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Industrial Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Maintenance Technician",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Project Engineer",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Manager, Employee Benefits",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Maintenance Technician II",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Commercial Facilities Maintenance Technician",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Facilities Analyst",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Chief Engineer (LOC)",
+          "state": "VA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Commercial Facilities Maintenance Technician",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Project Manager (LOC)",
+          "state": "VA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Human Resources Business Partner",
+          "state": "VA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Software Engineer",
           "state": "",
           "segment": "Schools",
           "tags": [
@@ -1893,116 +2138,50 @@
           "postedDate": "2026-12-05"
         },
         {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "VA",
+          "title": "Configuration & Design Engineer",
+          "state": "IL",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
         },
         {
-          "title": "John W. Danforth Company",
-          "state": "NY",
+          "title": "FPGA Design Engineer, Entry to Early Career",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
         },
         {
-          "title": "Dynalectric Company",
-          "state": "VA",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Services New York/New Jersey, Inc.",
-          "state": "NJ",
+          "title": "Configuration & Design Engineer",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
         },
         {
-          "title": "Shambaugh & Son, L.P.",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Government Services, Inc.",
-          "state": "VA",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "EMCOR Government Services, Inc.",
-          "state": "VA",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "General Laborer - Temp",
-          "state": "OH",
+          "title": "Test/Software Engineer",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
         },
         {
-          "title": "Low Voltage Integration Technician / Apprentice",
-          "state": "OH",
+          "title": "Senior Electrical Engineer",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
         },
         {
-          "title": "Foreman",
-          "state": "OH",
+          "title": "Senior Accountant",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
         },
         {
-          "title": "Foreman",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Senior Estimator",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Warehouse Associate-Mechanical",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Estimator",
-          "state": "OH",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Project Manager",
-          "state": "OH",
+          "title": "Jr. Buyer",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-05"
@@ -2031,7 +2210,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2069,7 +2248,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2150,7 +2329,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2212,7 +2391,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2266,11 +2445,13 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Solar Engineer - CMTA Energy Solutions",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
+          "title": "Project Engineer",
+          "state": "NY",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-12-06"
         },
         {
           "title": "Construction Manager - CMTA Energy Solutions",
@@ -2344,20 +2525,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-28"
-        },
-        {
-          "title": "Senior Construction Administrator",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
         },
         {
           "title": "Mechanical Engineer - CMTA Energy Solutions",
@@ -2449,6 +2616,20 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-23"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-23"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-23"
         }
       ],
       "patents": [],
@@ -2467,7 +2648,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2502,6 +2683,27 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Senior Account Executive",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Technology Analyst - User Experience",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Project Executive",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-06"
+        },
         {
           "title": "Talent Acquisition Manager - Recruitment Marketing",
           "state": "CA",
@@ -2690,27 +2892,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Business Acquisition Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Boiler Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Project Manager",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
         }
       ],
       "patents": [],
@@ -2729,7 +2910,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-84542",
+          "id": "construction-38122",
           "title": "Cities and developers want different things. A new playbook helps them find common ground.",
           "agency": "Construction Dive",
           "type": "Construction Project",
