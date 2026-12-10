@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,7 +96,14 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Sr. Analyst, Exposure Management (Remote)",
+          "title": "Design for Manufacturing Engineers",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Director, Product Planning, Fire Solutions",
           "state": "AZ",
           "segment": "Schools",
           "tags": [
@@ -104,17 +111,68 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Fire Sprinkler Installer",
-          "state": "NC",
+          "title": "Senior Electrical Designer",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Territory/Domain Field Sales Rep 4",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Life Safety Electronic Systems Sales Representative",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Welding Engineer",
+          "title": "Experienced Security Systems Technician",
+          "state": "CO",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Security Service Technician",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Structural Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Territory Manager, Fire Sprinkler",
           "state": "TX",
           "segment": "Schools",
           "tags": [
@@ -122,37 +180,17 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Material Handler II - 2nd Shift",
+          "title": "Continuous Improvement and Logistics Engineer",
           "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "HVAC Account Representative",
-          "state": "NY",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Logistics Coordinator",
-          "state": "TX",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Senior Mechanical Engineers",
+          "title": "Associate Project Manager",
           "state": "",
           "segment": "Schools",
           "tags": [
@@ -160,10 +198,10 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Senior HVAC Test Technicians",
+          "title": "Install Sales Representative",
           "state": "",
           "segment": "Schools",
           "tags": [
@@ -171,45 +209,7 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Modeling Engineer",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Fire Sprinkler Inspector",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Material Handler II - 1st Shift",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Senior HVAC Test Technicians",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         }
       ],
       "patents": [],
@@ -235,21 +235,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -339,230 +339,230 @@
           "description": "CONSTRUCTION SERVICES REBUILD CHILLERS, KINNEARY COURTHOUSE, 85 MARCONI BLVD, COLUMBUS, OHIO"
         },
         {
-          "date": "2022-06-03",
-          "value": 313000.0,
-          "state": "IL",
+          "date": "2026-02-15",
+          "value": 398120.12,
+          "state": "NE",
           "segment": "Healthcare",
           "agency": "Department of Veterans Affairs",
-          "description": "DELIVERY AND INSTALLATION OF A TRANE 200 TON AIR-COOLED WATER CHILLER FOR BUILDING 58, VA ILLIANA HEALTH CARE SYSTEM, DANVILLE, ILLINOIS."
+          "description": "EMERGENCY OEM HVAC RELOCATION SERVICE & MAINTENANCE SERVICE FOR THE VA NEBRASKA-WESTERN IOWA HEALTH CARE SYSTEM."
         }
       ],
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Quality Technician (Calibration) 1st Shift",
-          "state": "CO",
+          "title": "HVAC Technician",
+          "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Quality Technician (Calibration) 1st Shift",
-          "state": "CO",
+          "title": "HVAC Technician Support, Warehouse and Driver",
+          "state": "AZ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Sr. HVAC Technician - Rental Services",
-          "state": "CA",
+          "title": "HVAC Technician",
+          "state": "MI",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "HVAC Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Account Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Painter I 2nd Shift",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         },
         {
           "title": "Service Controls Technician",
           "state": "MI",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
           "title": "HVAC Technician",
-          "state": "FL",
+          "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Senior HVAC Field Service Technician",
-          "state": "TX",
+          "title": "Account Manager",
+          "state": "PA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Maintenance Mechanic 1st Shift",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Senior Structural Dynamics Engineer",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Account Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         },
         {
           "title": "Controls Technician",
           "state": "MI",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Service Controls Technician",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Controls Technician",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         },
         {
           "title": "Service Controls Technician",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "HVAC Technician",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
           "title": "Sr. HVAC Technician",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
           "title": "Sr. Controls Technician",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Controls Technician INTERN",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Service Controls Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Controls Technician INTERN",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Painter I 2nd Shift",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Electrical Helper",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Production Assembler",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Sr. HVAC Technician - Rental Services",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         },
         {
           "title": "Senior HVAC Field Service Technician",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Apprentice Technician",
+          "title": "Account Manager",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Service Controls Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "HVAC Installation Lead",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Sr Controls Technician",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Apprentice Technician",
+          "title": "Sr. Controls Technician",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Sr. Controls Technician - Valley View, OH",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Technician Lead",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Service Technician",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Sr Controls Technician",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "2027 Information Technology Intern",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "2027 Construction Project Management Intern",
+          "title": "Maintenance Mechanic 1st Shift",
           "state": "NJ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Service Coordinator III",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Shipping Coordinator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "2027 Information Technology Intern",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Warehouse Technician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "2027 Information Technology Intern",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Account Manager Supply",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Sr Controls Technician",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
+          "postedDate": "2026-12-09"
         }
       ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
+        {
+          "source": "google_news",
+          "title": "Mitsubishi Electric Trane HVAC US Celebrates Elite Diamond Contractors at the Company\u2019s Contractor Community Summit 2026 - Rutland Herald",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUXlDeGhJem40WmtxMWdyS0M5bXcyUXE3UjA0d1c0eC1qZElXdXh3b0wycWpPcUJvNUFoblBZZWs1R0dnR1ZPM096dlNhNDMxNEYyNHZYcmg4Y2lsVUVCcnZaR0poVnAtY3F1dDhPWENSZDJBSDY1emxVNThHVDRmQ2FYOXNLUzJ5cGp5U2c0Ylh5Vmt2OXJzRmlIaEhvX2Q1TE9UV01qV05iWmtxSHhObFIwMmVCOFFIbG",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUXlDeGhJem40WmtxMWdyS0M5bXcyUXE3UjA0d1c0eC1qZElXdXh3b0wycWpPcUJvNUFoblBZZWs1R0dnR1ZPM096dlNhNDMxNEYyNHZYcmg4Y2lsVUVCcnZaR0poVnAtY3F1dDhPWENSZDJBSDY1emxVNThHVDRmQ2FYOXNLUzJ5cGp5U2c0Ylh5Vmt2OXJzRmlIaEhvX2Q1TE9UV01qV05iWmtxSHhObFIwMmVCOFFIbGF2c3cweW5DVFRJVDEyT2lvNEVFcDFzeUJ4dEJUQjNpWGNLSFBNY2tkNGJuRTJ6RnVyckltNG9Gb1UyWnluTmdJUGI5T2NkdW1aV05oTi1KSGhXMmJtanYwVG1icXNMRlJrSXpCckxFSG9uM2RiSTRB?oc=5",
+          "published": "Wed, 09 Dec 2026 14:04:05 GMT"
+        },
         {
           "source": "google_news",
           "title": "Carrier - Climate and Energy Systems - yespress.io",
@@ -576,21 +576,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -651,18 +651,25 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Senior Energy Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Renewable Energy Intern",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
           "title": "Senior Account Executive",
           "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Solar Electrician",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
         },
         {
           "title": "Journeyman Electrician - PV & BESS",
@@ -691,20 +698,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Warehouse & Integration Assistant - Intern",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-02"
         },
         {
           "title": "Chief Engineer",
@@ -784,13 +777,6 @@
           "postedDate": "2026-11-25"
         },
         {
-          "title": "Site Safety and Health Officer / Quality Control Manager",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
           "title": "DDC Controls Technician Intern",
           "state": "",
           "segment": "Other",
@@ -819,18 +805,32 @@
           "postedDate": "2026-11-22"
         },
         {
-          "title": "Senior Service Account Executive - Controls & Building Automation",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
           "title": "Administrative Assistant",
           "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Energy/Utility Data Specialist",
+          "state": "WA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Solar Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-19"
+        },
+        {
+          "title": "Senior Construction Project Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-19"
         }
       ],
       "patents": [],
@@ -863,21 +863,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -944,38 +944,7 @@
         }
       ],
       "activeBids": [],
-      "jobPostings": [
-        {
-          "title": "Manufacturing Engineering Intern",
-          "state": "TX",
-          "segment": "University",
-          "tags": [
-            "University"
-          ],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Senior Firmware Engineer II",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Solution Architect - Retail Segment",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Paint Technician - 2nd Shift",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-06"
-        }
-      ],
+      "jobPostings": [],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [],
@@ -984,21 +953,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1207,21 +1176,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1253,6 +1222,15 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Energy Specialist - Syosset, NY",
+          "state": "NY",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-09"
+        },
         {
           "title": "Building Automation Systems Tech - Houston, TX",
           "state": "TX",
@@ -1317,21 +1295,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1588,21 +1566,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1663,21 +1641,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1766,21 +1744,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1957,146 +1935,114 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Superintendent",
-          "state": "TX",
+          "title": "Configuration & Design Engineer",
+          "state": "IL",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Estimator - Construction",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "General Manager of Service",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Dallas Mechanical Group LLC",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "DeBra-Kuempel Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Dallas Mechanical Group LLC",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Forest Electric Corp.",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "DeBra-Kuempel Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Tucker Mechanical",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Southern Industrial Constructors, Inc.",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Tucker Mechanical",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Dallas Mechanical Group LLC",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Shambaugh & Son, L.P.",
+          "title": "FPGA Design Engineer, Entry to Early Career",
           "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Configuration & Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Test/Software Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Electrical Construction Foreman",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Electrical Construction Foreman",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Assistant Superintendent",
+          "state": "TX",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "DeBra-Kuempel Inc.",
-          "state": "OH",
+          "title": "Electrical Construction Foreman",
+          "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Schmidt Electric Company, LLC - Chief Financial Officer",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         },
         {
           "title": "EMCOR Facilities Services, Inc.",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "EMCOR Government Services, Inc.",
+          "state": "CA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare",
+            "Municipal"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Dynalectric Company",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "DeBra-Kuempel Inc.",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Fluidics, Inc.",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         },
         {
           "title": "EMCOR Government Services, Inc.",
@@ -2105,70 +2051,116 @@
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "VA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Ohmstede Ltd.",
+          "title": "Ardent Services, LLC",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Dallas Mechanical Group LLC",
+          "title": "Native Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Shambaugh & Son, L.P.",
+          "state": "TX",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Shambaugh & Son, L.P.",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "EMCOR Government Services, Inc.",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Schmidt Electric Company, LLC",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Miller Electric Company",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-08"
+          "title": "University Mechanical & Engineering AZ",
+          "state": "AZ",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "QMEMS Production Supervisor",
-          "state": "CA",
+          "title": "Trautman & Shreve, Inc.",
+          "state": "CO",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-08"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Configuration & Design Engineer",
-          "state": "IL",
+          "title": "Trautman & Shreve, Inc.",
+          "state": "CO",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "FPGA Design Engineer, Entry to Early Career",
-          "state": "CA",
+          "title": "Trautman & Shreve, Inc.",
+          "state": "CO",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
         },
         {
-          "title": "Configuration & Design Engineer",
-          "state": "CA",
+          "title": "The Poole and Kent Corporation",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Trautman & Shreve, Inc.",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-07"
+          "postedDate": "2026-12-09"
+        },
+        {
+          "title": "Trautman & Shreve, Inc.",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
         }
       ],
       "patents": [],
@@ -2194,21 +2186,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2246,21 +2238,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2341,21 +2333,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2424,21 +2416,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2491,6 +2483,13 @@
       ],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-09"
+        },
         {
           "title": "Associate, Plumbing",
           "state": "CA",
@@ -2558,6 +2557,13 @@
             "Municipal"
           ],
           "postedDate": "2026-12-06"
+        },
+        {
+          "title": "Solar Engineer - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-05"
         },
         {
           "title": "Construction Manager - CMTA Energy Solutions",
@@ -2633,6 +2639,13 @@
           "postedDate": "2026-11-28"
         },
         {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-26"
+        },
+        {
           "title": "Mechanical Engineer - CMTA Energy Solutions",
           "state": "",
           "segment": "Other",
@@ -2649,27 +2662,6 @@
         {
           "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
           "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-23"
-        },
-        {
-          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
-          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-23"
@@ -2691,21 +2683,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2967,21 +2959,21 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-36019",
-          "title": "Construction planning picked up in November off healthcare, education",
+          "id": "construction-30916",
+          "title": "Construction planning picked up in November from healthcare, education",
           "agency": "Construction Dive",
           "type": "Construction Project",
           "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a minor blemish on th",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
           "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
         },
         {
-          "id": "construction-2122",
+          "id": "construction-99084",
           "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
           "agency": "Construction Dive",
           "type": "Construction Project",
