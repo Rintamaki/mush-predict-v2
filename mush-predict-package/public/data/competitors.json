@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,87 +96,120 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Life Safety Electronic Service Sales Representative",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "HVAC Journeyman Mechanic (Union)",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Security Service Technician",
-          "state": "NY",
+          "title": "Manufacturing Engineering Manager (onsite)",
+          "state": "FL",
           "segment": "Schools",
           "tags": [
             "Schools",
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "HVAC Controls Systems Technician - Entry Level",
-          "state": "GA",
+          "title": "Data Center Mech Svc Tech Appr (un)",
+          "state": "VA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Commercial Security Alarm Technician",
-          "state": "PA",
-          "segment": "University",
+          "title": "Security Installer (union)",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Security Installer",
+          "state": "NC",
+          "segment": "Schools",
           "tags": [
+            "Schools",
+            "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Tube Fitter Apprentice - 1st Shift",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Commercial Security Systems Account Executive",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Apprentice Mechanic (Union)",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "HVAC Site Superintendent / Facilities Manager",
+          "title": "Quality Engineer",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Global Quota Strategy & Sales Incentive Analytics Manager - Remote",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
+          "title": "BEST Technical Sales Trainee - HVAC Controls - Oklahoma City, OK",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University",
+            "Municipal"
+          ],
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Global Quota Strategy & Sales Incentive Analytics Manager - Remote",
-          "state": "CO",
+          "title": "Inspector - 2nd Shift",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Quality Analyst",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Electrical Engineer",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Life Safety Electronic Systems Sales Representative",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "HVAC Smart Building Account Executive",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Fire Alarm Service Technician",
+          "state": "NC",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Product Manager, Data Center Thermal Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
         }
       ],
       "patents": [],
@@ -195,29 +228,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -310,214 +329,214 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Rental HVAC Field Technician Helper",
-          "state": "AZ",
+          "title": "Sr HR Business Partner",
+          "state": "NC",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Commercial HVAC Service Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Machine Operator",
+          "title": "R&D Prototype Machinist II",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Engineer II - Controls System",
+          "title": "Inside Sales Specialist",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "HVAC Technician",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Team Leader II",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "HVAC Technician",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "EHS Technician I - 2nd Shift",
-          "state": "CO",
+          "title": "Yard Dog Operator Truck Driver",
+          "state": "MI",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Manufacturing Engineering Supervisor (Digital Factory)",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Inside Sales Representative",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Design Intern",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
         },
         {
           "title": "Materials Manager",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Residential Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
+          "title": "Inside Sales Specialist",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Customer Sales Associate",
+          "title": "Inside Sales Specialist",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
+          "title": "R&D Prototype Machinist II",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Residential Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "NJ",
+          "title": "HVAC Technician Support, Warehouse and Driver",
+          "state": "AZ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
+          "title": "Controls Technician Intern",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
+          "title": "Inside Sales Representative",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior Structural Dynamics Engineer",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Transportation Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior HVAC Technician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Engineer II - Controls System",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Transportation Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CHVAC Americas Design for Manufacturing and Assembly (DFMA) Coach",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Controls Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
           "title": "Union HVAC Technician",
           "state": "FL",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Senior HVAC Technician",
+          "title": "Inside Sales Specialist",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Associate Embedded SW Engineer",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Material Handler",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Yard Dog Operator Truck Driver",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Account Manager - RHVAC",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "HVAC Technician Support, Warehouse and Driver",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "HR Business Partner",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Controls Technician \u2013 Automation & Controls Expert Services (ACES)",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Inside Sales Representative",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Maintenance Apprentice",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Team Leader II",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Manufacturing Engineering Supervisor (Digital Factory)",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
         }
       ],
       "patents": [],
@@ -525,17 +544,10 @@
       "newsArticles": [
         {
           "source": "google_news",
-          "title": "Mitsubishi Electric Trane HVAC US Celebrates Elite Diamond Contractors at the Company\u2019s Contractor Community Summit 2026 - Rutland Herald",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUXlDeGhJem40WmtxMWdyS0M5bXcyUXE3UjA0d1c0eC1qZElXdXh3b0wycWpPcUJvNUFoblBZZWs1R0dnR1ZPM096dlNhNDMxNEYyNHZYcmg4Y2lsVUVCcnZaR0poVnAtY3F1dDhPWENSZDJBSDY1emxVNThHVDRmQ2FYOXNLUzJ5cGp5U2c0Ylh5Vmt2OXJzRmlIaEhvX2Q1TE9UV01qV05iWmtxSHhObFIwMmVCOFFIbG",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUXlDeGhJem40WmtxMWdyS0M5bXcyUXE3UjA0d1c0eC1qZElXdXh3b0wycWpPcUJvNUFoblBZZWs1R0dnR1ZPM096dlNhNDMxNEYyNHZYcmg4Y2lsVUVCcnZaR0poVnAtY3F1dDhPWENSZDJBSDY1emxVNThHVDRmQ2FYOXNLUzJ5cGp5U2c0Ylh5Vmt2OXJzRmlIaEhvX2Q1TE9UV01qV05iWmtxSHhObFIwMmVCOFFIbGF2c3cweW5DVFRJVDEyT2lvNEVFcDFzeUJ4dEJUQjNpWGNLSFBNY2tkNGJuRTJ6RnVyckltNG9Gb1UyWnluTmdJUGI5T2NkdW1aV05oTi1KSGhXMmJtanYwVG1icXNMRlJrSXpCckxFSG9uM2RiSTRB?oc=5",
-          "published": "Wed, 09 Dec 2026 14:04:05 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Carrier - Climate and Energy Systems - yespress.io",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE5icmQ0TjF1TWN6bGFMRklwcHZjV29xbmVScHF5MnhzSmNRRVNTdnBTMkNscE9UYjRHWkR0QmUtcjM?oc=5\" target=\"_blank\">Carrier - Climate and Energy Systems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5icmQ0TjF1TWN6bGFMRklwcHZjV29xbmVScHF5MnhzSmNRRVNTdnBTMkNscE9UYjRHWkR0QmUtcjM?oc=5",
-          "published": "Thu, 22 Oct 2026 07:00:00 GMT"
+          "title": "Mitsubishi Electric Trane HVAC US Celebrates Elite Diamond Contractors at the Company\u2019s Contractor Community Summit 2026 - Business Wire",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPUWZROUJqYlhSV0h0UmlsbzNVaVF0Q1V3UTBqM0xjU2V0aVk2ZW9LWTRPb1diMzB4QXB0NU9MTEZ4dUJNSFBaQjJjdlRSVnJuN0pRaUxRUmJ4Y19wU01nSTVGOTduYmpONk1aN0hnMFhWV202LVc2N21Ba1h0VmlkMHN3ajE1YTBFY09JTmFweW5YbGhqZGpFZ0t6Q1VNX2FzQU9yeHdpUEw4UDEyR1hDLU9fc05rdi1Waj",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUWZROUJqYlhSV0h0UmlsbzNVaVF0Q1V3UTBqM0xjU2V0aVk2ZW9LWTRPb1diMzB4QXB0NU9MTEZ4dUJNSFBaQjJjdlRSVnJuN0pRaUxRUmJ4Y19wU01nSTVGOTduYmpONk1aN0hnMFhWV202LVc2N21Ba1h0VmlkMHN3ajE1YTBFY09JTmFweW5YbGhqZGpFZ0t6Q1VNX2FzQU9yeHdpUEw4UDEyR1hDLU9fc05rdi1WajlXbF9pZmNFZHRGVnVWZ1B3d1Z6ZWk4cVgxa3ZPVWJBOEdrZ3dDWnpra2p1TGVEUllaenZYQjR1aHhkdUpxYU0zWG9tR2tiRWE2aXpaZw?oc=5",
+          "published": "Wed, 09 Dec 2026 14:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -543,29 +555,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -618,13 +616,6 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Energy & Sustainability Intern",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
           "title": "HVAC Mechanic",
           "state": "VA",
           "segment": "Other",
@@ -660,20 +651,6 @@
           "postedDate": "2026-12-09"
         },
         {
-          "title": "Solar Electrician",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Solar Electrician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-04"
-        },
-        {
           "title": "Journeyman Electrician - BESS & PV",
           "state": "CA",
           "segment": "Other",
@@ -707,13 +684,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-02"
         },
         {
           "title": "Account Executive",
@@ -798,6 +768,41 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-22"
+        },
+        {
+          "title": "DDC Controls Technician Intern",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "DDC Controls Technician Intern",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
+        },
+        {
+          "title": "Administrative Assistant",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Energy/Utility Data Specialist",
+          "state": "WA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-21"
+        },
+        {
+          "title": "Solar Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-19"
         }
       ],
       "patents": [],
@@ -808,13 +813,6 @@
           "title": "Ameresco and Roseburg Urban Sanitary Authority Complete $1M Solar and Battery Storage Project in Oregon - citybiz",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdHZfT0JPOUtCVEgxdjZUVkpZa1ZqdEJKQXFFYnZzY19RUmlxRDd5eEo1OXByVVZ0aXcxME5vTjAyNFZyZjlIb2RHNDh2cmVWZm5QeWlIR3NnZ3g3S09nQWZPOTFndTZCaG9JYnc0YzEydFp4RkZrbmcyMmxPRUtyNkhhZE5pVHNnZ05LVl9iUlc1S2l4NkVaVlNxZ05PUE1vOUxWczlHalpYYjdmd0FQSVJHRUdLMTBwaz",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdHZfT0JPOUtCVEgxdjZUVkpZa1ZqdEJKQXFFYnZzY19RUmlxRDd5eEo1OXByVVZ0aXcxME5vTjAyNFZyZjlIb2RHNDh2cmVWZm5QeWlIR3NnZ3g3S09nQWZPOTFndTZCaG9JYnc0YzEydFp4RkZrbmcyMmxPRUtyNkhhZE5pVHNnZ05LVl9iUlc1S2l4NkVaVlNxZ05PUE1vOUxWczlHalpYYjdmd0FQSVJHRUdLMTBwazRRM2V5X2luVGJwVjMwNG1yWDU3eFgzN0FJOVR1b1U?oc=5",
-          "published": "Wed, 14 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Roseburg Urban Sanitary Authority and Ameresco Celebrate Completion of Energy Infrastructure Project - Business Wire",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX0xfSF9EOVlOMlZPTlU2MGxPU3pKYWJCdGRfX1VPUnJ4WlJqQWZ4eEN1MHhYVTRqUjIyYkFrMGxsRWw0Ti1zN2JCN1FvZ2Y3OWI1TmtqbmVUckV0VlZGRkRSNVZGUnEzQVBoZjNfRlhaRGxFWFV3dmpqMm1ycW9CMlpCNHN3WEU5VVlXN3BiV294X2xPZGdRLUxvQnNjN2R2NmpoVjBYT2F0MVkwZXZ0NGt1VUZYNjMtaz",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX0xfSF9EOVlOMlZPTlU2MGxPU3pKYWJCdGRfX1VPUnJ4WlJqQWZ4eEN1MHhYVTRqUjIyYkFrMGxsRWw0Ti1zN2JCN1FvZ2Y3OWI1TmtqbmVUckV0VlZGRkRSNVZGUnEzQVBoZjNfRlhaRGxFWFV3dmpqMm1ycW9CMlpCNHN3WEU5VVlXN3BiV294X2xPZGdRLUxvQnNjN2R2NmpoVjBYT2F0MVkwZXZ0NGt1VUZYNjMtazlRSDhidEN6YjZTMTduLWpfNEtHd21jS2VaYnBwUXRhUmJnR0dwaGttUjZoVjQ4YXZvREZR?oc=5",
           "published": "Wed, 14 Oct 2026 07:00:00 GMT"
         },
         {
@@ -830,29 +828,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -913,184 +897,209 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Senior Product Applications Engineer",
+          "title": "Sales Representative - Home Solutions",
           "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Downstream Supply Chain Planner",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "OEM Key Account Manager",
+          "title": "Sales Representative - Home Solutions",
           "state": "FL",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "OEM Drives Business Development Manager",
+          "title": "Advanced- Cooling Technical Support Specialist",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Data Architect",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Commodity Buyer",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Cooling SME\u2013 Piping Specialist",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Technical Support Engineer - GIS",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer 2027 Continuous Improvement Intern",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Head of Global Contracting",
           "state": "",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-10"
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Project Engineer I",
+          "title": "Safety Manager",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Manufacturing Operator - 2nd Shift",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Expert Cybersecurity Engineer - Networks",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Project Manager \u2013 ERP and Complex Project Systems",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Drives Business Development & Growth Leader",
+          "state": "NC",
+          "segment": "Schools",
+          "tags": [
+            "Schools"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Project Engineering Mechanical Supervisor",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Sales Representative - Home Solutions",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Systems Engineering, Power System",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Manufacturing Liaison",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "OEM Business Development Specialist",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Summer 2027 Manufacturing Process Intern",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Systems Engineering, Power System",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Engineer I, Electrical Systems Design",
           "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Industrial Program Manager",
-          "state": "",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "OEM Key Account Manager",
-          "state": "FL",
+          "title": "Senior Hardware Certification Design and Compliance Engineer",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "OEM Key Account Manager",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "OEM Key Account Manager",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Field Service Technician - HVAC/Cooling",
+          "title": "Water/Waste Water Strategic Account Executive",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Field Service Representative - Secure Power/Electronic",
-          "state": "VA",
+          "title": "Offer Design Expert",
+          "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "OEM Drives Business Development Manager",
-          "state": "",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Talent Development Partner",
-          "state": "IL",
+          "title": "BMS Service Specialist II",
+          "state": "NY",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Associate Quotation Specialist",
-          "state": "NC",
+          "title": "Services Solution Architect",
+          "state": "AZ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "Supply Chain Support DVC",
-          "state": "OH",
+          "title": "Marketing Operations & AI Leader",
+          "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "OEM Drives Business Development Manager",
-          "state": "",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Field Service Representative - Power Distribution/Electrical",
+          "title": "Systems Specialist II, BMS",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior Customer Project Planning Specialist",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Field Service Representative - Secure Power/Electronic",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior Technical Trainer I",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "OEM Drives Business Development Manager",
-          "state": "OH",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "OEM Drives Business Development Manager",
-          "state": "IL",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "EcoConsult Product Owner",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Associate Quotation Specialist",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         }
       ],
       "patents": [],
@@ -1101,29 +1110,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -1286,7 +1281,134 @@
         }
       ],
       "activeBids": [],
-      "jobPostings": [],
+      "jobPostings": [
+        {
+          "title": "HVAC-R Technician",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "AI/ML Scientist - Physical AI, Autonomous Systems",
+          "state": "NJ",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Clinical Product Manager, CT",
+          "state": "PA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Pharmaceutical Lab Technician, Denver, CO",
+          "state": "CO",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Regional Service Manager - Chicago, IL",
+          "state": "IL",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Project Manager - Construction & Medical Imaging Installs -Detroit - Field / Travel",
+          "state": "MI",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Sr. Medical Physicist (Lubbock, TX)",
+          "state": "TX",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Manufacturing Technician - Dania Beach, FL",
+          "state": "FL",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Account Executive Critical Care (NY)",
+          "state": "NY",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Pharmaceutical Lab Technician, Sacramento, CA",
+          "state": "CA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Supply IBP Manager",
+          "state": "NY",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Medical Imaging Field Engineer 2 - St. Louis, MO",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Cardiovascular Sales Executive - San Francisco Region/N. California",
+          "state": "CA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Clinical Training Specialist - Upstate New York & New England",
+          "state": "NY",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        }
+      ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
@@ -1331,29 +1453,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -1450,29 +1558,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -1499,6 +1593,13 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Assistant Estimator",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
         {
           "title": "Senior Project Manager",
           "state": "NY",
@@ -1702,15 +1803,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-10-18"
-        },
-        {
-          "title": "Permit Technician",
-          "state": "CA",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-10-18"
         }
       ],
       "patents": [],
@@ -1721,29 +1813,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -1796,29 +1874,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -1899,29 +1963,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -2090,67 +2140,216 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Configuration & Design Engineer",
+          "title": "Project Manager - Mechanical MEP",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Ohmstede Industrial Services, Inc. Job Template - Temporary HR Clerk",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "EMCOR Government Services, Inc.",
+          "state": "CA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "IKM Building Solutions, Inc.",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mesa Energy Systems, Inc.",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "MOR PPM, Inc.",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Ohmstede Industrial Services, Inc.",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "IKM Building Solutions, Inc.",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Miller Electric Company",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Miller Electric Company",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "R & R Mechanical, LLC",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Shambaugh & Son, L.P.",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Gibson Electric Co., Inc. - Intern",
           "state": "IL",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
-          "title": "FPGA Design Engineer, Entry to Early Career",
+          "title": "Pipe Welder (WILM CORN EW)",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Rigger (RAL LF JR)",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "HVAC Service Project Manager",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Account Manager - HVAC Service",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Welder II",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Plumber",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Dispatcher I",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Construction Project Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Site Safety Manager",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Electrical Superintendent",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "General Maintenance Tech",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Application Engineer I",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Configuration & Design Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Test/Software Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior Electrical Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Senior Accountant",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Jr. Buyer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "FPGA Design Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Electrical Engineer",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-11"
         },
         {
           "title": "Service Coordinator",
@@ -2164,157 +2363,6 @@
         {
           "title": "Dynalectric Company",
           "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Dynalectric Company",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Havel",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "IKM Building Solutions, Inc.",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Gibson Electric Co., Inc.",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Southern Industrial Constructors, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "IKM Building Solutions, Inc.",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Shambaugh & Son, L.P.",
-          "state": "TX",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Mesa Energy Systems, Inc.",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "IKM Building Solutions, Inc.",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CCI Mechanical, Inc.",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "CCI Mechanical, Inc.",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Energy Management and Control Services, Inc.",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "University"
-          ],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "BAS Service Technician (Tridium)",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Electrical Project Manager",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Proposal Coordinator",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-10"
-        },
-        {
-          "title": "Project Manager, Maryville, TN",
-          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-10"
@@ -2343,29 +2391,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -2395,29 +2429,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -2490,29 +2510,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -2573,29 +2579,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -2640,6 +2632,83 @@
       ],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Mechanical Engineer",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Engineer - CMTA Energy Solutions",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Engineer - CMTA Energy Solutions",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Mechanical Engineer",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
         {
           "title": "Contract Administrator/Revenue Accountant",
           "state": "",
@@ -2744,6 +2813,13 @@
           "postedDate": "2026-12-06"
         },
         {
+          "title": "Solar Engineer - CMTA Energy Solutions",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-05"
+        },
+        {
           "title": "Construction Manager - CMTA Energy Solutions",
           "state": "",
           "segment": "Other",
@@ -2763,120 +2839,25 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Construction Administrator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Construction Administrator",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Construction Administrator",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Construction Administrator",
-          "state": "VA",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Solar Engineer - CMTA Energy Solutions",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-28"
-        },
-        {
-          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-28"
-        },
-        {
-          "title": "Senior Solar Engineer - CMTA Energy Solutions",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-28"
-        },
-        {
-          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Mechanical Engineer - CMTA Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-26"
-        },
-        {
-          "title": "Mechanical Engineer - CMTA Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-25"
         }
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [
-        {
-          "source": "google_news",
-          "title": "Engineering giant CMTA goes big on UC co-ops - University of Cincinnati",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjJJWUd2aWZtT0Z2YXFOeVNKakhnTmd2eS1ObEVNMW84MkllXy1zWXZOZ09FWG52aGc1TVdOaW12UnlQM3V2aVF1a1dzdWRlN3lVdDdjMGFNWE1XOFlSUmF4TzNIbVh3Ri1ZenJSZlNYQUJfVkNheDFkeWE1VkpIalZwZFZEdw?oc=5\" target=\"_blank\">Engineering giant CMTA goes big on UC co-ops<",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjJJWUd2aWZtT0Z2YXFOeVNKakhnTmd2eS1ObEVNMW84MkllXy1zWXZOZ09FWG52aGc1TVdOaW12UnlQM3V2aVF1a1dzdWRlN3lVdDdjMGFNWE1XOFlSUmF4TzNIbVh3Ri1ZenJSZlNYQUJfVkNheDFkeWE1VkpIalZwZFZEdw?oc=5",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
-        }
-      ],
+      "newsArticles": [],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
@@ -2904,6 +2885,55 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Commissioning Lead",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Commissioning Technician- Startup",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Commissioning Specialist",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Superintendent - Mission Critical",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Service Account Manager",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Accountant",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Associate Accountant",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
           "title": "Service Operations Manager",
           "state": "AZ",
           "segment": "Other",
@@ -2911,7 +2941,7 @@
           "postedDate": "2026-12-10"
         },
         {
-          "title": "Billing Administrator",
+          "title": "Design Engineer I",
           "state": "",
           "segment": "Other",
           "tags": [],
@@ -3009,13 +3039,6 @@
           "postedDate": "2026-12-04"
         },
         {
-          "title": "Senior Design Engineer - Structural",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-04"
-        },
-        {
           "title": "Project Executive",
           "state": "",
           "segment": "Other",
@@ -3063,48 +3086,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Division Safety Director",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Shop Facilities Coordinator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Shop Facilities Coordinator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Senior Project Manager - Mission Critical",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Senior Purchasing Agent",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Senior Purchasing Agent",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
         }
       ],
       "patents": [],
@@ -3123,29 +3104,15 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-81483",
-          "title": "Construction planning picked up in November from healthcare, education",
+          "id": "construction-45194",
+          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
-          "posted": "Tue, 08 Dec 2026 15:00:00 -0500",
+          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
           "deadline": "",
           "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp\" /></div></figure><p>A slight month-over-month drop in data center plans put a blemish on the late",
-          "url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        },
-        {
-          "id": "construction-37797",
-          "title": "Barton Malow JV tops out $1.2B South Carolina hospital",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Mon, 07 Dec 2026 16:53:44 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/0vZ3EX-579PdtvaJ7YeSWAFc9MIJ6sxvydpZ7Gwm4VE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NMlBfMjAyNjEyMDJfMDg4MS1zY2FsZWQuanBn.webp\" /></div></figure><p>The 823,000-square-foot Roper Hospital in North Charleston will include 3",
-          "url": "https://www.constructiondive.com/news/south-carolina-hospital-barton-malow-roper-hospital/876624/",
+          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
+          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
           "source": "Construction Dive",
           "keyword_hit": "construction",
           "segment": "Healthcare"
