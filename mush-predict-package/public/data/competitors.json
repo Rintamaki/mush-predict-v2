@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,105 +96,141 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Manufacturing Engineering Manager (onsite)",
-          "state": "FL",
+          "title": "Application Security Engineer (Remote)",
+          "state": "AZ",
           "segment": "Schools",
           "tags": [
             "Schools",
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Data Center Mech Svc Tech Appr (un)",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Security Installer (union)",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Security Installer",
-          "state": "NC",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Quality Engineer",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "BEST Technical Sales Trainee - HVAC Controls - Oklahoma City, OK",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University",
-            "Municipal"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inspector - 2nd Shift",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Quality Analyst",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Senior Electrical Engineer",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Life Safety Electronic Systems Sales Representative",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "HVAC Smart Building Account Executive",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
           "title": "Fire Alarm Service Technician",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Engineering Manager - New Product Introduction (onsite)",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Client Resource Coordinator 2",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Production Technician, 3rd Shift",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Skilled HVAC Controls Systems Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "HVAC Controls Systems Intern - Summer 2027",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Painter - 1st Shift",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "HVAC Equipment Service Tech Journeyman (union)",
+          "state": "NY",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Sr. Software Developer/Team Lead",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "HVAC Truck Based Controls Service Technician",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Manufacturing Engineer II",
+          "state": "TX",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "AI/ML Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Basis of Design Account Executive - Data Centers",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Commercial HVAC Estimator, Major Projects (Southeast)",
           "state": "NC",
           "segment": "Schools",
           "tags": [
@@ -202,14 +238,18 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Product Manager, Data Center Thermal Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
+          "title": "BEST Technical Sales Trainee - HVAC Controls- Huntington Beach, CA",
+          "state": "CA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -228,7 +268,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -329,214 +369,207 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Customer Sales Associate",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Sr. Lab Electrical Engineer",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Operational Excellence Intern",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Rental Applications Engineer",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "SBU Logistics Leader",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Rental Applications Engineer",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
           "title": "Sr HR Business Partner",
           "state": "NC",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "R&D Prototype Machinist II",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inside Sales Specialist",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "HVAC Technician",
+          "title": "Intern - Operations",
           "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Team Leader II",
+          "title": "Operational Excellence Intern",
           "state": "GA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "HVAC Technician",
+          "title": "Quality Auditor",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Yard Dog Operator Truck Driver",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Manufacturing Engineering Supervisor (Digital Factory)",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inside Sales Representative",
+          "title": "SBU Logistics Leader",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Mechanical Design Intern",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Materials Manager",
+          "title": "Materials, Inventory & Flow Leader",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inside Sales Specialist",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inside Sales Specialist",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "R&D Prototype Machinist II",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "HVAC Technician Support, Warehouse and Driver",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Controls Technician Intern",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inside Sales Representative",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Union HVAC Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Inside Sales Specialist",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Associate Embedded SW Engineer",
-          "state": "WI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Material Handler",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Yard Dog Operator Truck Driver",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Account Manager - RHVAC",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "HVAC Technician Support, Warehouse and Driver",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
           "title": "HR Business Partner",
           "state": "NJ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Senior Controls Technician \u2013 Automation & Controls Expert Services (ACES)",
+          "title": "Materials, Inventory & Flow Leader",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Inside Sales Representative",
+          "title": "Product Support Co-op",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Maintenance Apprentice",
+          "title": "SBU Logistics Leader",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Team Leader II",
-          "state": "GA",
+          "title": "SBU Logistics Leader",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Manufacturing Engineering Supervisor (Digital Factory)",
-          "state": "MI",
+          "title": "Materials, Inventory & Flow Leader",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "SBU Logistics Leader",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Materials, Inventory & Flow Leader",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Account Manager",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Quality Engineering Co-op Intern",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Brazer (Assembler) - Durango - 2nd Shift",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Machinist 1st Shift",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Account Manager - RHVAC",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Contracting Site Superintendent",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Customer Sales Associate",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Quality Auditor",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Product Support Co-op",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -548,6 +581,13 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPUWZROUJqYlhSV0h0UmlsbzNVaVF0Q1V3UTBqM0xjU2V0aVk2ZW9LWTRPb1diMzB4QXB0NU9MTEZ4dUJNSFBaQjJjdlRSVnJuN0pRaUxRUmJ4Y19wU01nSTVGOTduYmpONk1aN0hnMFhWV202LVc2N21Ba1h0VmlkMHN3ajE1YTBFY09JTmFweW5YbGhqZGpFZ0t6Q1VNX2FzQU9yeHdpUEw4UDEyR1hDLU9fc05rdi1Waj",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUWZROUJqYlhSV0h0UmlsbzNVaVF0Q1V3UTBqM0xjU2V0aVk2ZW9LWTRPb1diMzB4QXB0NU9MTEZ4dUJNSFBaQjJjdlRSVnJuN0pRaUxRUmJ4Y19wU01nSTVGOTduYmpONk1aN0hnMFhWV202LVc2N21Ba1h0VmlkMHN3ajE1YTBFY09JTmFweW5YbGhqZGpFZ0t6Q1VNX2FzQU9yeHdpUEw4UDEyR1hDLU9fc05rdi1WajlXbF9pZmNFZHRGVnVWZ1B3d1Z6ZWk4cVgxa3ZPVWJBOEdrZ3dDWnpra2p1TGVEUllaenZYQjR1aHhkdUpxYU0zWG9tR2tiRWE2aXpaZw?oc=5",
           "published": "Wed, 09 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "source": "google_news",
+          "title": "Carrier - Climate and Energy Systems - yespress.io",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE5icmQ0TjF1TWN6bGFMRklwcHZjV29xbmVScHF5MnhzSmNRRVNTdnBTMkNscE9UYjRHWkR0QmUtcjM?oc=5\" target=\"_blank\">Carrier - Climate and Energy Systems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">yespress.io</font>",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5icmQ0TjF1TWN6bGFMRklwcHZjV29xbmVScHF5MnhzSmNRRVNTdnBTMkNscE9UYjRHWkR0QmUtcjM?oc=5",
+          "published": "Thu, 22 Oct 2026 07:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -555,7 +595,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -616,6 +656,27 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Solar Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Finanical Compliance Manager",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Energy & Sustainability Intern",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-10"
+        },
+        {
           "title": "HVAC Mechanic",
           "state": "VA",
           "segment": "Other",
@@ -625,13 +686,6 @@
         {
           "title": "Administrative Assistant",
           "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-09"
-        },
-        {
-          "title": "Engineering Intern",
-          "state": "IL",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-09"
@@ -658,13 +712,6 @@
           "postedDate": "2026-12-04"
         },
         {
-          "title": "Senior Account Executive",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-04"
-        },
-        {
           "title": "Solar Electrician",
           "state": "WA",
           "segment": "Other",
@@ -684,6 +731,32 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-04"
+        },
+        {
+          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Power Plant Specialist",
+          "state": "MA",
+          "segment": "University",
+          "tags": [
+            "University"
+          ],
+          "postedDate": "2026-12-02"
+        },
+        {
+          "title": "Construction Site Superintendent",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare",
+            "Municipal"
+          ],
+          "postedDate": "2026-12-02"
         },
         {
           "title": "Account Executive",
@@ -775,34 +848,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-22"
-        },
-        {
-          "title": "DDC Controls Technician Intern",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-22"
-        },
-        {
-          "title": "Administrative Assistant",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Energy/Utility Data Specialist",
-          "state": "WA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-21"
-        },
-        {
-          "title": "Solar Electrician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
         }
       ],
       "patents": [],
@@ -828,7 +873,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -897,209 +942,220 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Sales Representative - Home Solutions",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Sales Representative - Home Solutions",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Advanced- Cooling Technical Support Specialist",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Data Architect",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Commodity Buyer",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Senior Cooling SME\u2013 Piping Specialist",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Technical Support Engineer - GIS",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Summer 2027 Continuous Improvement Intern",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Head of Global Contracting",
+          "title": "Executive Assistant",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Safety Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Manufacturing Operator - 2nd Shift",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Expert Cybersecurity Engineer - Networks",
+          "title": "Global Social Media Brand Strategist",
           "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Project Manager \u2013 ERP and Complex Project Systems",
+          "title": "Fabrication Manager",
+          "state": "",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Field Service Technician - HVAC/Cooling",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Summer 2027 Technical Offer Management Intern",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Assembly Technician - 1st Shift",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Inside Service Sales Representative",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Project Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Product Technical Lead Engineer",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Market Development Leader, Complex Projects (Wastewater)",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Regional Category Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Electrical Assembler- 2nd Shift",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Field Service Representative I",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Drives Business Development & Growth Leader",
-          "state": "NC",
+          "title": "Senior Sustainability Sales Representative",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "NAM MDC EHS Leader",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Global Social Media Brand Strategist",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Maintenance Associate I",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Engineer II, Manufacturing Process Quality",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Sustainability Sales Representative",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Inside Service Sales Representative",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Sustainability Sales Representative",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Technical Writer Intern",
+          "state": "NJ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Inside Service Sales Representative",
+          "state": "IL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Production Associate I",
+          "state": "TX",
           "segment": "Schools",
           "tags": [
             "Schools"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Project Engineering Mechanical Supervisor",
-          "state": "",
+          "title": "Senior Sustainability Sales Representative",
+          "state": "CO",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Sales Representative - Home Solutions",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
+          "title": "Production Associate II",
+          "state": "TX",
+          "segment": "Schools",
+          "tags": [
+            "Schools"
+          ],
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Senior Systems Engineering, Power System",
+          "title": "Business Systems Analyst",
           "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Manufacturing Liaison",
+          "title": "Material Handler",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "OEM Business Development Specialist",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Summer 2027 Manufacturing Process Intern",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Senior Systems Engineering, Power System",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Engineer I, Electrical Systems Design",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Senior Hardware Certification Design and Compliance Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Water/Waste Water Strategic Account Executive",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Offer Design Expert",
+          "title": "Business Development Executive",
           "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "BMS Service Specialist II",
-          "state": "NY",
+          "title": "Downstream Planning Leader",
+          "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Services Solution Architect",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Marketing Operations & AI Leader",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Systems Specialist II, BMS",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -1110,7 +1166,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1283,130 +1339,140 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "HVAC-R Technician",
+          "title": "Clinical Training Specialist (Clinical Science Liaison \u2013 CSL) Washington DC & N. Virginia",
           "state": "",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "AI/ML Scientist - Physical AI, Autonomous Systems",
-          "state": "NJ",
+          "title": "Enterprise Project Manager",
+          "state": "GA",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Clinical Product Manager, CT",
-          "state": "PA",
+          "title": "Manager, Product Marketing Varian Americas",
+          "state": "GA",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Pharmaceutical Lab Technician, Denver, CO",
-          "state": "CO",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Regional Service Manager - Chicago, IL",
-          "state": "IL",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Project Manager - Construction & Medical Imaging Installs -Detroit - Field / Travel",
-          "state": "MI",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Sr. Medical Physicist (Lubbock, TX)",
+          "title": "Inside Sales Executive, Assay (Southwest Region)",
           "state": "TX",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Manufacturing Technician - Dania Beach, FL",
+          "title": "Systems Engineer",
+          "state": "CA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Pharmacist - Dania Beach, FL",
           "state": "FL",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Account Executive Critical Care (NY)",
-          "state": "NY",
+          "title": "Product Sales Executive, SE Texas, X-Ray Products RF",
+          "state": "TX",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Pharmaceutical Lab Technician, Sacramento, CA",
+          "title": "Inside Sales Executive, Assay (South Central Region)",
+          "state": "GA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Laboratory Diagnostics Automation and Informatics Trainer- Cary, NC",
+          "state": "NC",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "CT Clinical Education/Applications Specialist - REMOTE - Atlanta, GA",
+          "state": "GA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Director, Commercial Roadmap & Partnerships, AMS - Remote",
           "state": "CA",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Supply IBP Manager",
-          "state": "NY",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Medical Imaging Field Engineer 2 - St. Louis, MO",
+          "title": "Customer Service Engineer 2 - Alexandria, Louisiana",
           "state": "",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Cardiovascular Sales Executive - San Francisco Region/N. California",
-          "state": "CA",
+          "title": "Customer Service Engineer 2 - Ft. Collins, Colorado",
+          "state": "CO",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Clinical Training Specialist - Upstate New York & New England",
-          "state": "NY",
+          "title": "Sr. ServiceNow Solution Architect",
+          "state": "NC",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Regulatory Affairs Specialist",
+          "state": "MA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -1453,7 +1519,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1558,7 +1624,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1813,7 +1879,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1874,7 +1940,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1930,7 +1996,7 @@
         },
         {
           "date": "2015-09-24",
-          "value": 19859267.72,
+          "value": 20396513.72,
           "state": "TX",
           "segment": "Healthcare",
           "agency": "Department of Veterans Affairs",
@@ -1963,7 +2029,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2081,6 +2147,14 @@
           "description": "PREPARE ARC FLASH & COORDINATION STUDY AT ST E CAMPUS."
         },
         {
+          "date": "2026-09-24",
+          "value": 129960.38,
+          "state": "VA",
+          "segment": "University",
+          "agency": "General Services Administration",
+          "description": "EMERGENCY ROOF COLLAPSE TEMPORARY SAFETY FENCING, ST. ELIZABETHS WEST CAMPUS, 2701 MARTIN LUTHER KING AVE SE, WASHINGTON DC 20032"
+        },
+        {
           "date": "2026-07-27",
           "value": 125000.0,
           "state": "DC",
@@ -2127,245 +2201,239 @@
           "segment": "University",
           "agency": "General Services Administration",
           "description": "BPA CALL TO REPLACE PLATES AND GASKETS ON TWO (2) EXISTING HEAT EXCHANGERS LOCATED IN THE WEST ADDITION AT ST. ELIZABETHS CAMPUS."
-        },
-        {
-          "date": "2026-09-24",
-          "value": 62598.58,
-          "state": "VA",
-          "segment": "University",
-          "agency": "General Services Administration",
-          "description": "EMERGENCY ROOF COLLAPSE TEMPORARY SAFETY FENCING, ST. ELIZABETHS WEST CAMPUS, 2701 MARTIN LUTHER KING AVE SE, WASHINGTON DC 20032"
         }
       ],
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Project Manager - Mechanical MEP",
+          "title": "QA/QC Specialist - Mechanical Systems",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Ohmstede Industrial Services, Inc. Job Template - Temporary HR Clerk",
+          "title": "Journeyman Electrician",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "EMCOR Government Services, Inc.",
-          "state": "CA",
+          "title": "Electrical Site Safety Manager",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Electrical Site Safety Manager",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Electrical Site Safety Manager",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Electrical Site Safety Manager",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "I&E Safety Coordinator",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Rabalais Constructors, LLC",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "CCI Mechanical, Inc.",
+          "state": "",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "IKM Building Solutions, Inc.",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "S. A. Comunale Co., Inc.",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Mesa Energy Systems, Inc.",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "MOR PPM, Inc.",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Ohmstede Industrial Services, Inc.",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "IKM Building Solutions, Inc.",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Miller Electric Company",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Miller Electric Company",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "R & R Mechanical, LLC",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
           "title": "Shambaugh & Son, L.P.",
-          "state": "",
+          "state": "MI",
           "segment": "Healthcare",
           "tags": [
             "Healthcare"
           ],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
-          "title": "Gibson Electric Co., Inc. - Intern",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Pipe Welder (WILM CORN EW)",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Rigger (RAL LF JR)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "HVAC Service Project Manager",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Account Manager - HVAC Service",
-          "state": "WI",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Welder II",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Plumber",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Dispatcher I",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Construction Project Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Site Safety Manager",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Electrical Superintendent",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "General Maintenance Tech",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Application Engineer I",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Service Coordinator",
+          "title": "Native Energy Solutions",
           "state": "TX",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-10"
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
         },
         {
           "title": "Dynalectric Company",
-          "state": "AZ",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-10"
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "EMCOR Facilities Services, Inc.",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "EMCOR Group, Inc.",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Rabalais Constructors, LLC",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Fleet Support Associate",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Energy Marshal",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Electrician (GBORO GTP RB)",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Electrical Project Manager",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Commissioning Specialist Cx",
+          "state": "GA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "PPM Lab Helper (CROSS) 8.3",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Business Development Manager",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Business Development Manager",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Business Development Manager",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Controls Division Manager",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Commercial Maintenance Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Mechanical Estimator",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Assistant Chief Engineer (SHC)",
+          "state": "CA",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -2391,7 +2459,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2429,7 +2497,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2464,36 +2532,7 @@
       ],
       "contractAwards": [],
       "activeBids": [],
-      "jobPostings": [
-        {
-          "title": "Inside Sales Representative (Test)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Marketing Associate - Digital & Social Media (Test)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Project Engineer (Test)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
-        },
-        {
-          "title": "Customer Service Specialist (Test)",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-19"
-        }
-      ],
+      "jobPostings": [],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
@@ -2510,7 +2549,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2579,7 +2618,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2633,11 +2672,60 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Mechanical Engineer",
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
           "state": "VA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-11"
+          "postedDate": "2026-12-12"
         },
         {
           "title": "Mechanical Engineer - CMTA Energy Solutions",
@@ -2710,6 +2798,27 @@
           "postedDate": "2026-12-11"
         },
         {
+          "title": "Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
+          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
           "title": "Contract Administrator/Revenue Accountant",
           "state": "",
           "segment": "Other",
@@ -2750,106 +2859,25 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-08"
-        },
-        {
-          "title": "Project Engineer",
-          "state": "NY",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Senior Mechanical Engineer - CMTA Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Senior Project Development Engineer (Federal) - CMTA Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Mechanical Engineer Intern/Co-op Summer 2027 - Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Mechanical Engineer Intern/Co-op Summer 2027 - Energy Solutions",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Mechanical Engineer Intern/Co-op Summer 2027 - Energy Solutions",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-07"
-        },
-        {
-          "title": "Project Engineer",
-          "state": "NY",
-          "segment": "Municipal",
-          "tags": [
-            "Municipal"
-          ],
-          "postedDate": "2026-12-06"
-        },
-        {
-          "title": "Solar Engineer - CMTA Energy Solutions",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-05"
-        },
-        {
-          "title": "Construction Manager - CMTA Energy Solutions",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Senior Electrical Engineer",
-          "state": "AZ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Construction Administrator",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-03"
         }
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [],
+      "newsArticles": [
+        {
+          "source": "google_news",
+          "title": "Engineering giant CMTA goes big on UC co-ops - University of Cincinnati",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjJJWUd2aWZtT0Z2YXFOeVNKakhnTmd2eS1ObEVNMW84MkllXy1zWXZOZ09FWG52aGc1TVdOaW12UnlQM3V2aVF1a1dzdWRlN3lVdDdjMGFNWE1XOFlSUmF4TzNIbVh3Ri1ZenJSZlNYQUJfVkNheDFkeWE1VkpIalZwZFZEdw?oc=5\" target=\"_blank\">Engineering giant CMTA goes big on UC co-ops<",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjJJWUd2aWZtT0Z2YXFOeVNKakhnTmd2eS1ObEVNMW84MkllXy1zWXZOZ09FWG52aGc1TVdOaW12UnlQM3V2aVF1a1dzdWRlN3lVdDdjMGFNWE1XOFlSUmF4TzNIbVh3Ri1ZenJSZlNYQUJfVkNheDFkeWE1VkpIalZwZFZEdw?oc=5",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2885,6 +2913,41 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Senior Structural Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Service Coordinator",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Safety Coordinator - Manufacturing",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Senior Controls Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
+          "title": "Safety Manager",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-11"
+        },
+        {
           "title": "Commissioning Lead",
           "state": "",
           "segment": "Other",
@@ -2914,13 +2977,6 @@
         },
         {
           "title": "Senior Service Account Manager",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-11"
-        },
-        {
-          "title": "Accountant",
           "state": "CA",
           "segment": "Other",
           "tags": [],
@@ -3058,34 +3114,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-03"
-        },
-        {
-          "title": "Service Account Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-28"
-        },
-        {
-          "title": "Travel Project Manager",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "Travel Senior Project Manager",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
-        },
-        {
-          "title": "QA/QC Professional",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-11-27"
         }
       ],
       "patents": [],
@@ -3104,7 +3132,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-45194",
+          "id": "construction-14159",
           "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
           "agency": "Construction Dive",
           "type": "Construction Project",
