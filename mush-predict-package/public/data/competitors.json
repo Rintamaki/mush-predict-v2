@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,68 +96,7 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Fire Suppression Service Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Fire Sprinkler Service Sales Representative",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "HVAC Building Controls Travel Engineer/Remote",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "BEST Technical Sales Trainee - Fire - Denver, CO",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Senior IT Auditor",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Team Lead - Shipping 2nd Shift",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Manufacturing Supervisor",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Director Job Architecture",
+          "title": "Senior Mechanical Engineers",
           "state": "AZ",
           "segment": "Schools",
           "tags": [
@@ -165,7 +104,50 @@
             "Healthcare",
             "University"
           ],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Welding Engineer",
+          "state": "TX",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Structural Engineer",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Security Technician (union)",
+          "state": "VA",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Pharmaceutical Project Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "HVAC Mechanical Service Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
         }
       ],
       "patents": [],
@@ -177,27 +159,19 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVpkOE1FZDRfNklkZ2cwZmswNWtQQkI3N1BwNmJWVWtKUjlnN3E3emFUSk5MMzlpT3c5SDc4Z0doeUdsWkpWUjU5cUp5WHlCLWJCdE9aYTE0WjNCT29WOEFTdFl1WVVNd2pOQ05SRHdPRWlrRklqelA2ZDdkS0RTRlBibXM4MV8teWtqTnc4eHFtQnM?oc=5\" target=\"_blank\">Siemens Desigo CC Leads Buil",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVpkOE1FZDRfNklkZ2cwZmswNWtQQkI3N1BwNmJWVWtKUjlnN3E3emFUSk5MMzlpT3c5SDc4Z0doeUdsWkpWUjU5cUp5WHlCLWJCdE9aYTE0WjNCT29WOEFTdFl1WVVNd2pOQ05SRHdPRWlrRklqelA2ZDdkS0RTRlBibXM4MV8teWtqTnc4eHFtQnM?oc=5",
           "published": "Sun, 15 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "source": "google_news",
+          "title": "Global Energy Efficiency Improves 1.8% in 2025, India Leads at 4% as $800 Billion Investment Falls Short of COP28 Target: IEA - GreentechLead",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeDlrMDZYMHJEZzB4dDVtNmF2a2ZuY2diX2d3bDZwM0FJZHM1ZmNrRlZEeU1VWEYyUXdUTlNBMkFvNW5KWmJZMkxZN0JXa1BOVnAwcG5ianB2SExwb3plcnhSUFFvZXNSX1NCUTlLLTZrbldCMHZObC1pcXhJaFhNZFZxQTdKZk1lbG5SR18zVlZfWU5aeUo2ZEhKS2RxNlZ6dEpuSVVLakp1eXJzQ3ZLd0lwY09lWUlITU",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeDlrMDZYMHJEZzB4dDVtNmF2a2ZuY2diX2d3bDZwM0FJZHM1ZmNrRlZEeU1VWEYyUXdUTlNBMkFvNW5KWmJZMkxZN0JXa1BOVnAwcG5ianB2SExwb3plcnhSUFFvZXNSX1NCUTlLLTZrbldCMHZObC1pcXhJaFhNZFZxQTdKZk1lbG5SR18zVlZfWU5aeUo2ZEhKS2RxNlZ6dEpuSVVLakp1eXJzQ3ZLd0lwY09lWUlITUVhaUllMldScWJSbWZEaWVmZ0VKT0x4bnpjOUFoM2hfUmZFRWd3N3FROC14cnhVc2JWWnJlTzh6T2VfemY0U2JqYnhtUQ?oc=5",
+          "published": "Mon, 23 Nov 2026 08:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Trane Technologies",
@@ -285,67 +259,18 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Contracting Controls Technician",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "HVAC Technician Apprentice",
+          "title": "Mechanical CAD Designer - Data Center HVAC",
           "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
-          "title": "HVAC Service Technician",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "HVAC Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Thermo King Technician/Mechanic",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Technician Lead",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "HVAC Technician (Brevard)",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Apprentice HVAC Controls Technician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Remote Support Specialist \u2013 Commercial HVAC & Controls",
+          "title": "Data Center HVAC Mechanical Project Manager",
           "state": "MI",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
           "title": "Assistant Material Planner-P1",
@@ -493,6 +418,48 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-13"
+        },
+        {
+          "title": "IMP Manufacturing Technician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-13"
+        },
+        {
+          "title": "HR Business Partner",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-13"
+        },
+        {
+          "title": "Thermo King Technician/Mechanic",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-13"
+        },
+        {
+          "title": "Account Manager Supply",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-13"
+        },
+        {
+          "title": "Remote Support Specialist \u2013 Commercial HVAC & Controls",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-13"
+        },
+        {
+          "title": "OPEX Lean Technician-P5, 2nd Shift",
+          "state": "MI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-13"
         }
       ],
       "patents": [],
@@ -530,22 +497,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Ameresco",
@@ -670,6 +622,13 @@
           "postedDate": "2026-12-04"
         },
         {
+          "title": "Senior Account Executive",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-04"
+        },
+        {
           "title": "Solar Electrician",
           "state": "WA",
           "segment": "Other",
@@ -689,22 +648,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Power Plant Specialist",
-          "state": "MA",
-          "segment": "University",
-          "tags": [
-            "University"
-          ],
-          "postedDate": "2026-12-02"
         },
         {
           "title": "Construction Site Superintendent",
@@ -792,38 +735,22 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-23"
+        },
+        {
+          "title": "DDC Controls Technician Intern",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-22"
         }
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [
-        {
-          "source": "google_news",
-          "title": "Budderfly to invest $500M to finance and operate municipal energy upgrades - Utility Dive",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5\" ",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5",
-          "published": "Fri, 20 Nov 2026 08:00:00 GMT"
-        }
-      ],
+      "newsArticles": [],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Schneider Electric",
@@ -879,32 +806,32 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Pre-Sales Solution Engineer",
-          "state": "CO",
+          "title": "Chief Systems Architect",
+          "state": "MA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
-          "title": "SAP Business Process Expert - Sales Distribution",
+          "title": "Mechanical Line Associate",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Quality Engineer",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Senior Manager, Data Scientist",
           "state": "TX",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Building Automation Engineer II, Software",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Foxboro DCS Senior Service Engineer I",
-          "state": "NJ",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         }
       ],
       "patents": [],
@@ -913,22 +840,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Siemens Smart Infrastructure",
@@ -1092,17 +1004,17 @@
       "newsArticles": [
         {
           "source": "google_news",
+          "title": "Sustainability excellence in hospitals - Siemens Healthineers",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWtFY191ZE15eFcxdWVyblJPdld4Z253SDQ1RnVWTy0xTEsyX3QyLVdqUUR0M05FS0RHekZBcVRYSGllb1Fmd2Q4ZW5DeG1uZEhHWDU2dWVQUk1EVE96cWZ4djhWenNkZGliM29HTWwxT25oSmpVSTZ3S3BEUnQycndIX2ZHUFNoWUs0eVNVMGdiVy1D?oc=5\" target=\"_blank\">Sustainability excellence i",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdWtFY191ZE15eFcxdWVyblJPdld4Z253SDQ1RnVWTy0xTEsyX3QyLVdqUUR0M05FS0RHekZBcVRYSGllb1Fmd2Q4ZW5DeG1uZEhHWDU2dWVQUk1EVE96cWZ4djhWenNkZGliM29HTWwxT25oSmpVSTZ3S3BEUnQycndIX2ZHUFNoWUs0eVNVMGdiVy1D?oc=5",
+          "published": "Tue, 15 Dec 2026 09:22:37 GMT"
+        },
+        {
+          "source": "google_news",
           "title": "Siemens Desigo CC Leads Building Energy Management Systems - Energy Digital",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVpkOE1FZDRfNklkZ2cwZmswNWtQQkI3N1BwNmJWVWtKUjlnN3E3emFUSk5MMzlpT3c5SDc4Z0doeUdsWkpWUjU5cUp5WHlCLWJCdE9aYTE0WjNCT29WOEFTdFl1WVVNd2pOQ05SRHdPRWlrRklqelA2ZDdkS0RTRlBibXM4MV8teWtqTnc4eHFtQnM?oc=5\" target=\"_blank\">Siemens Desigo CC Leads Buil",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQVpkOE1FZDRfNklkZ2cwZmswNWtQQkI3N1BwNmJWVWtKUjlnN3E3emFUSk5MMzlpT3c5SDc4Z0doeUdsWkpWUjU5cUp5WHlCLWJCdE9aYTE0WjNCT29WOEFTdFl1WVVNd2pOQ05SRHdPRWlrRklqelA2ZDdkS0RTRlBibXM4MV8teWtqTnc4eHFtQnM?oc=5",
           "published": "Sun, 15 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Sustainability excellence in hospitals - Siemens Healthineers",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxObGFhRi1mZnctTDZ4aTRnN2dPYnpmdktDeHVIODh2RVFobWRsVGlod0xtenhjS0R6YnNfVm1sRjYzUXhsYURwYndtWVZOVUFIOTBBV0xVUkt1TExXZ1ZNQm92cFdIZ2ladkN3M0t2RkFmQjE3SktPWUNqNlg5emlXNHJDMHhhY0gzck9OaVF5a2s?oc=5\" target=\"_blank\">Sustainability excellence in hos",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGFhRi1mZnctTDZ4aTRnN2dPYnpmdktDeHVIODh2RVFobWRsVGlod0xtenhjS0R6YnNfVm1sRjYzUXhsYURwYndtWVZOVUFIOTBBV0xVUkt1TExXZ1ZNQm92cFdIZ2ladkN3M0t2RkFmQjE3SktPWUNqNlg5emlXNHJDMHhhY0gzck9OaVF5a2s?oc=5",
-          "published": "Fri, 27 Nov 2026 04:48:16 GMT"
         },
         {
           "source": "google_news",
@@ -1129,22 +1041,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Cenergistic",
@@ -1234,22 +1131,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Willdan Group",
@@ -1474,13 +1356,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-10-21"
-        },
-        {
-          "title": "Office Coordinator",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-18"
         }
       ],
       "patents": [],
@@ -1489,22 +1364,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Energy Systems Group",
@@ -1550,22 +1410,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "NORESCO",
@@ -1639,22 +1484,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "EMCOR Group",
@@ -1822,63 +1652,196 @@
           "state": "IL",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
           "title": "FPGA Design Engineer, Entry to Early Career",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Test/Software Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
           "title": "Configuration & Design Engineer",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
-          "title": "Senior Electrical Engineer",
+          "title": "Test/Software Engineer",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
           "title": "Senior Accountant",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
-          "title": "FPGA Design Engineer",
+          "title": "Senior Electrical Engineer",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
-        },
-        {
-          "title": "Electrical Engineer",
-          "state": "IL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
         },
         {
           "title": "Jr. Buyer",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-14"
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "FPGA Design Engineer",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Fire Alarm Project Manager",
+          "state": "TX",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Senior Safety Manager",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Northstar Fire Protection of Texas, Inc.",
+          "state": "TX",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "John W. Danforth Company",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Mesa Energy Systems, Inc.",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Intermech, Inc.",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Southern Industrial Constructors, Inc.",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Mesa Energy Systems, Inc.",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Morley-Moss Inc.",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "S. A. Comunale Co., Inc.",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "IKM Building Solutions, Inc.",
+          "state": "WI",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "EMCOR Services Automated Controls",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "John W. Danforth Company",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "John W. Danforth Company",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "John W. Danforth Company",
+          "state": "NY",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "John W. Danforth Company",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Southern Industrial Constructors, Inc.",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Environmental Specialties, LLC",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
+        },
+        {
+          "title": "Environmental Specialties, LLC",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-15"
         },
         {
           "title": "Rigger Helper (AUS ROH RF)",
@@ -1893,147 +1856,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Cloud Security Analyst",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Cloud Security Analyst",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Service Coordinator",
-          "state": "MI",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Commercial Facilities Maintenance Technician",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Project Coordinator",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "RMMC Lead",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Certified Payroll Administrator",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-13"
-        },
-        {
-          "title": "QA/QC Specialist - Mechanical Systems",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Journeyman Electrician",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Electrical Site Safety Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Electrical Site Safety Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Electrical Site Safety Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Electrical Site Safety Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "I&E Safety Coordinator",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "EMCOR Facilities Services, Inc.",
-          "state": "MI",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Rabalais Constructors, LLC",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "CCI Mechanical, Inc.",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Shambaugh & Son, L.P.",
-          "state": "MI",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-12"
-        },
-        {
-          "title": "Native Energy Solutions",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -2041,38 +1863,23 @@
       "newsArticles": [
         {
           "source": "google_news",
-          "title": "EMCOR Group, Inc. Announces Agreement to Acquire P1 Construction, LLC - Yahoo Finance",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNczVwVU1NSnpfZkJ1MGhwaGVSeWpCTVJrU1NOclJVWnhoMHBqdmFPTkloU3BQRm5KdlplTTBETXczZ1Q1cWdkNm9FdGFpemZvLUZ3dmx3b0pNTnR6RTdzcXVXdzNDYlVSb2NGRVRGcHpRclZ6OFdObURYN1NpYzdqTUtiX040YWFRUW9Ta1RjRnZsLVZEcFpEQVgzR05NR3VEVVE?oc=5\" target=\"_blank\">EMCOR Gr",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczVwVU1NSnpfZkJ1MGhwaGVSeWpCTVJrU1NOclJVWnhoMHBqdmFPTkloU3BQRm5KdlplTTBETXczZ1Q1cWdkNm9FdGFpemZvLUZ3dmx3b0pNTnR6RTdzcXVXdzNDYlVSb2NGRVRGcHpRclZ6OFdObURYN1NpYzdqTUtiX040YWFRUW9Ta1RjRnZsLVZEcFpEQVgzR05NR3VEVVE?oc=5",
+          "title": "Clark Hill Corporate Team Advises P1 Construction in Agreement to Be Acquired by EMCOR Group - Clark Hill",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVVCZ3JyTjRJUWVIWFE0MXMtV3poUGVFQy1RdV9zM1Z1OTFWMXlQa2Y4TjdTU1hqeVZXajlaT1p3Y1poejNMdndSQmdMQnI0aGFGc01lU3ZHY1JmeFc1MVhDaERhRUoyWE5na0pvM1VGT0VxZXNfd3VldWF1ckVQamZ6T0Mzb05ONHgxUTVLSU5kb0lGZzhYTHpfTUFjdDhBNDJXV1NkRnhrczFDNTNxVUJfckx6YkRseT",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVVCZ3JyTjRJUWVIWFE0MXMtV3poUGVFQy1RdV9zM1Z1OTFWMXlQa2Y4TjdTU1hqeVZXajlaT1p3Y1poejNMdndSQmdMQnI0aGFGc01lU3ZHY1JmeFc1MVhDaERhRUoyWE5na0pvM1VGT0VxZXNfd3VldWF1ckVQamZ6T0Mzb05ONHgxUTVLSU5kb0lGZzhYTHpfTUFjdDhBNDJXV1NkRnhrczFDNTNxVUJfckx6YkRseThyV2JlbUFJYVdRYWNsVW9idjJDT25TMGc?oc=5",
           "published": "Fri, 13 Nov 2026 08:00:00 GMT"
         },
         {
           "source": "google_news",
-          "title": "Clark Hill Corporate Team Advises P1 Construction in Agreement to Be Acquired by EMCOR Group - Clark Hill",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVVCZ3JyTjRJUWVIWFE0MXMtV3poUGVFQy1RdV9zM1Z1OTFWMXlQa2Y4TjdTU1hqeVZXajlaT1p3Y1poejNMdndSQmdMQnI0aGFGc01lU3ZHY1JmeFc1MVhDaERhRUoyWE5na0pvM1VGT0VxZXNfd3VldWF1ckVQamZ6T0Mzb05ONHgxUTVLSU5kb0lGZzhYTHpfTUFjdDhBNDJXV1NkRnhrczFDNTNxVUJfckx6YkRseT",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMVVCZ3JyTjRJUWVIWFE0MXMtV3poUGVFQy1RdV9zM1Z1OTFWMXlQa2Y4TjdTU1hqeVZXajlaT1p3Y1poejNMdndSQmdMQnI0aGFGc01lU3ZHY1JmeFc1MVhDaERhRUoyWE5na0pvM1VGT0VxZXNfd3VldWF1ckVQamZ6T0Mzb05ONHgxUTVLSU5kb0lGZzhYTHpfTUFjdDhBNDJXV1NkRnhrczFDNTNxVUJfckx6YkRseThyV2JlbUFJYVdRYWNsVW9idjJDT25TMGc?oc=5",
+          "title": "EMCOR Group, Inc. Announces Agreement to Acquire P1 Construction, LLC - Yahoo Finance",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNczVwVU1NSnpfZkJ1MGhwaGVSeWpCTVJrU1NOclJVWnhoMHBqdmFPTkloU3BQRm5KdlplTTBETXczZ1Q1cWdkNm9FdGFpemZvLUZ3dmx3b0pNTnR6RTdzcXVXdzNDYlVSb2NGRVRGcHpRclZ6OFdObURYN1NpYzdqTUtiX040YWFRUW9Ta1RjRnZsLVZEcFpEQVgzR05NR3VEVVE?oc=5\" target=\"_blank\">EMCOR Gr",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczVwVU1NSnpfZkJ1MGhwaGVSeWpCTVJrU1NOclJVWnhoMHBqdmFPTkloU3BQRm5KdlplTTBETXczZ1Q1cWdkNm9FdGFpemZvLUZ3dmx3b0pNTnR6RTdzcXVXdzNDYlVSb2NGRVRGcHpRclZ6OFdObURYN1NpYzdqTUtiX040YWFRUW9Ta1RjRnZsLVZEcFpEQVgzR05NR3VEVVE?oc=5",
           "published": "Fri, 13 Nov 2026 08:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Ideal Impact",
@@ -2095,22 +1902,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "ENGIE Services US",
@@ -2135,26 +1927,19 @@
       "jobPostings": [],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [],
+      "newsArticles": [
+        {
+          "source": "google_news",
+          "title": "OSU\u2019s energy plant fires up \u2013 3 years late and at least 100% over budget - The Business Journals",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1pFQVlmRGdDX0d5NG1Jc3ZDQkVaRHVRZHBicDRuOWJRcXNmbklrZU1tR1FJR1BJeDNFSk92V0dmMjJwWFpJVVFFcmpWNVJEbjNxNmhHT1ZuMjJkdkUzU1A3d2k2bndlTThsZHo3Qk1Cb1BZTG9KQjgzeTVnTHlHT21QWFcyM2g1SGxockRLTms0NGNZQkdB?oc=5\" target=\"_blank\">OSU\u2019s energy plant fire",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1pFQVlmRGdDX0d5NG1Jc3ZDQkVaRHVRZHBicDRuOWJRcXNmbklrZU1tR1FJR1BJeDNFSk92V0dmMjJwWFpJVVFFcmpWNVJEbjNxNmhHT1ZuMjJkdkUzU1A3d2k2bndlTThsZHo3Qk1Cb1BZTG9KQjgzeTVnTHlHT21QWFcyM2g1SGxockRLTms0NGNZQkdB?oc=5",
+          "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Bernhard",
@@ -2208,22 +1993,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "CMTA",
@@ -2460,22 +2230,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     },
     {
       "name": "Southland Industries",
@@ -2715,22 +2470,7 @@
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
-      "constructionProjects": [
-        {
-          "id": "construction-53507",
-          "title": "Punch List: $573M Texas hospital hits halfway mark, Jacobs wins $372M Oregon water facility",
-          "agency": "Construction Dive",
-          "type": "Construction Project",
-          "posted": "Fri, 11 Dec 2026 09:16:00 -0500",
-          "deadline": "",
-          "state": "",
-          "description": "<figure><div><img src=\"https://imgproxy.divecdn.com/chRwbg6Flk44VE_80KC9a6S4OvGgAnlFaKzxD9HzPP8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yMDI0XzA4XzE0X1RTSF9NYWluX0VudHJ5X1JlbmRlcmluZy5wbmc=.webp\" /></div></figure><p>Plus, AECOM nabs two jobs from the U.S. Army Corps of Eng",
-          "url": "https://www.constructiondive.com/news/punch-list-texas-hospital-hits-halfway-jacobs-wins-oregon-water/877051/",
-          "source": "Construction Dive",
-          "keyword_hit": "construction",
-          "segment": "Healthcare"
-        }
-      ]
+      "constructionProjects": []
     }
   ]
 }
