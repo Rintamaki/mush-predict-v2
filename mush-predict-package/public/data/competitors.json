@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,6 +96,88 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "Fire Inspector II",
+          "state": "NC",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Class II AHU Fabricator (1st Shift)",
+          "state": "",
+          "segment": "Healthcare",
+          "tags": [
+            "Healthcare"
+          ],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Fire Alarm Installer",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Outside Sales Representative \u2013 Building Solutions",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Class II AHU Fabricator",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Tube Fitter Apprentice - 2nd Shift",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Sr. Facilities Engineer",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Manufacturing Launch Manager",
+          "state": "TX",
+          "segment": "Municipal",
+          "tags": [
+            "Municipal"
+          ],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Commercial Security Account Executive",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Lead Generation Inside Sales Representative",
+          "state": "WI",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-21"
+        },
+        {
           "title": "Maintenance Operations Tech",
           "state": "",
           "segment": "Other",
@@ -105,134 +187,6 @@
         {
           "title": "Sr. Supplier Scheduler",
           "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Painter\u2013 3rd Shift",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "HVAC Service Operations Manager",
-          "state": "IL",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Fire Detection Service Technician",
-          "state": "GA",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Machine Operator, 2nd Shift",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Controls Systems Technician",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Client Services Representative",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Security Installer Technician (union)",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Engineering Project Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Maintenance & Facilities Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Engineering Technician I",
-          "state": "TX",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Customer Support Representative",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Security Service Technician (union)",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Controls Project Manager",
-          "state": "",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Assembler \u2013 1st shift",
-          "state": "",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-20"
@@ -254,7 +208,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -355,148 +309,176 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Assembler I - 2nd Shift - Durango",
-          "state": "CO",
+          "title": "Sr. HVAC Technician",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Material Hander - Receiving - 1st Shift",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Material Hander - Receiving - 1st Shift",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Sr Commercial HVAC Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "HVAC Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Senior Controls Account Manager",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Senior Controls Account Manager",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Sr Commercial HVAC Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Customer Sales Associate",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Sr. HVAC Field Technician",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Area Service Leader-HVAC",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
           "title": "Senior Service HVAC Controls Technician - Brea, CA",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
-          "title": "Sr Commercial HVAC Technician",
+          "title": "Service Technician Apprentice",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Remote Support Specialist",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Sr. Field Service Technician",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
-          "title": "Sr Commercial HVAC Technician",
+          "title": "Senior HVAC/Controls Technician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Account Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "HVAC Service Technician - Black Hawk, SD",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Technician-Rental Services",
+          "state": "AZ",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "HVAC Service Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Sr. HVAC Technician",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
-          "title": "Equipment Project Administrator",
-          "state": "CA",
+          "title": "Controls Service Technician",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
-          "title": "Sr Commercial HVAC Technician",
-          "state": "CA",
+          "title": "Field Service Technician II",
+          "state": "NJ",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
-          "title": "Sr Commercial HVAC Technician",
-          "state": "CA",
+          "title": "Commercial HVAC Service Technician",
+          "state": "FL",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "HVAC Technician - Newport News/Hampton/Gloucester/Williamsburg, VA",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "HVAC Technician",
+          "state": "FL",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Sr Controls Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "HVAC Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Senior Controls Technician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Account Manager",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
         },
         {
           "title": "Chiller Technician",
           "state": "CA",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-21"
+          "postedDate": "2026-12-22"
         },
         {
-          "title": "HVAC Technician",
+          "title": "HVAC Field Service Technician",
           "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Material Hander - Receiving - 1st Shift",
+          "state": "CO",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-21"
         },
         {
-          "title": "Apprentice-Technician",
-          "state": "",
+          "title": "Material Hander - Receiving - 1st Shift",
+          "state": "CO",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-21"
         },
         {
-          "title": "Controls Technician",
-          "state": "",
+          "title": "Sr Commercial HVAC Technician",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-21"
@@ -509,60 +491,18 @@
           "postedDate": "2026-12-21"
         },
         {
-          "title": "Controls Technician",
-          "state": "FL",
+          "title": "Senior Controls Account Manager",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-21"
         },
         {
-          "title": "HVAC Technician",
-          "state": "",
+          "title": "Senior Controls Account Manager",
+          "state": "CA",
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-21"
-        },
-        {
-          "title": "HVAC Technician",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Senior Field Service Technician - Atlanta, GA",
-          "state": "GA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Senior Field Service Technician - Denver, CO",
-          "state": "CO",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "HVAC Controls Technician",
-          "state": "FL",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Senior Data Engineer & Scientist",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Services Operations Leader-Life Science Solutions",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
         }
       ],
       "patents": [],
@@ -574,20 +514,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3hISV9Sc3NCSlBsUmdEbG90dXZPdGI1TVhOWmJici0zc2JDMmpIZ08xZkpHRnktVXhmX3hkRktsdHZQMjlCRWh6TXBLQ1oyLUVzY0xCR0ZGb2NVc29jZzRURlNnVTNWS0pOVTUta05YaUtSS1RtaDhkaGZfNDA1UVphZTRmRXJCYjFNNjJISG1Edw?oc=5\" target=\"_blank\">Petrobras Strengthens Offshor",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3hISV9Sc3NCSlBsUmdEbG90dXZPdGI1TVhOWmJici0zc2JDMmpIZ08xZkpHRnktVXhmX3hkRktsdHZQMjlCRWh6TXBLQ1oyLUVzY0xCR0ZGb2NVc29jZzRURlNnVTNWS0pOVTUta05YaUtSS1RtaDhkaGZfNDA1UVphZTRmRXJCYjFNNjJISG1Edw?oc=5",
           "published": "Fri, 11 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Mitsubishi Electric Trane HVAC US Celebrates Elite Diamond Contractors at the Company\u2019s Contractor Community Summit 2026 - Business Wire",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxPUWZROUJqYlhSV0h0UmlsbzNVaVF0Q1V3UTBqM0xjU2V0aVk2ZW9LWTRPb1diMzB4QXB0NU9MTEZ4dUJNSFBaQjJjdlRSVnJuN0pRaUxRUmJ4Y19wU01nSTVGOTduYmpONk1aN0hnMFhWV202LVc2N21Ba1h0VmlkMHN3ajE1YTBFY09JTmFweW5YbGhqZGpFZ0t6Q1VNX2FzQU9yeHdpUEw4UDEyR1hDLU9fc05rdi1Waj",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUWZROUJqYlhSV0h0UmlsbzNVaVF0Q1V3UTBqM0xjU2V0aVk2ZW9LWTRPb1diMzB4QXB0NU9MTEZ4dUJNSFBaQjJjdlRSVnJuN0pRaUxRUmJ4Y19wU01nSTVGOTduYmpONk1aN0hnMFhWV202LVc2N21Ba1h0VmlkMHN3ajE1YTBFY09JTmFweW5YbGhqZGpFZ0t6Q1VNX2FzQU9yeHdpUEw4UDEyR1hDLU9fc05rdi1WajlXbF9pZmNFZHRGVnVWZ1B3d1Z6ZWk4cVgxa3ZPVWJBOEdrZ3dDWnpra2p1TGVEUllaenZYQjR1aHhkdUpxYU0zWG9tR2tiRWE2aXpaZw?oc=5",
-          "published": "Wed, 09 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Daikin Wins Four Energy Conservation Awards in Japan, Including R290 Showcase - https://megaproject.com/",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0EtMXVUZ2ZQZkxZOWFoU01uTVdTWTJHcTRRVWstb2hHZ19HT2k5UklkMktUOTBIWEQyRjgzajQ0THpsdEFYb09yY1p6SEtrdHA4ejlVZUNxcC1oNC1hdUxsUWlWdWc0UEtMTEF0dVUwRmlTaU1yQ2ptTTZLOG1xY1IxT21MN1ltcDVIcFVKWGNUTEtxNEl1TDR5b0djQnhfXzRibF9qVlUwWjVLSHgw?oc=5\" target=",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0EtMXVUZ2ZQZkxZOWFoU01uTVdTWTJHcTRRVWstb2hHZ19HT2k5UklkMktUOTBIWEQyRjgzajQ0THpsdEFYb09yY1p6SEtrdHA4ejlVZUNxcC1oNC1hdUxsUWlWdWc0UEtMTEF0dVUwRmlTaU1yQ2ptTTZLOG1xY1IxT21MN1ltcDVIcFVKWGNUTEtxNEl1TDR5b0djQnhfXzRibF9qVlUwWjVLSHgw?oc=5",
-          "published": "Sun, 13 Dec 2026 21:57:12 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -595,7 +521,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -668,13 +594,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Senior Service Account Executive - Controls & Building Automation",
-          "state": "OH",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-19"
         },
         {
           "title": "Operations Manager - Solar O&M",
@@ -775,6 +694,13 @@
           "postedDate": "2026-12-09"
         },
         {
+          "title": "Journeyman Electrician - BESS & PV",
+          "state": "CA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-04"
+        },
+        {
           "title": "Senior Account Executive",
           "state": "",
           "segment": "Other",
@@ -803,19 +729,11 @@
           "postedDate": "2026-12-04"
         },
         {
-          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-02"
-        },
-        {
-          "title": "Construction Site Superintendent",
-          "state": "",
-          "segment": "Healthcare",
+          "title": "Power Plant Specialist",
+          "state": "MA",
+          "segment": "University",
           "tags": [
-            "Healthcare",
-            "Municipal"
+            "University"
           ],
           "postedDate": "2026-12-02"
         },
@@ -853,18 +771,18 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-11-26"
+        },
+        {
+          "title": "Senior Mechanical Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-11-25"
         }
       ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
-        {
-          "source": "google_news",
-          "title": "Ameresco and Klickitat Valley Health Announce Completion of Solar Carport and Ground Source Heat Pump Projects - Yahoo Finance",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRjLUQzeVRFZTd5czV0MkpZNTBYV3pzQXdjZ3dSZi1POV9SUDlHQV9VWWhGSk1WbDRUckZhTVRWUU1TVlRXcmFyUVFSZHQ5UGh6SUx4YmdlalJ3RHZ1elRyUFI0NTZ2c2hQR3RzUVc4MnF3Y2lyN1RwU2VIVkY4blRmNzRqdUFyVzNUYUdWajdxRjVSOHdndjFkdElHWVU?oc=5\" target=\"_blank\">Ameresco and",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRjLUQzeVRFZTd5czV0MkpZNTBYV3pzQXdjZ3dSZi1POV9SUDlHQV9VWWhGSk1WbDRUckZhTVRWUU1TVlRXcmFyUVFSZHQ5UGh6SUx4YmdlalJ3RHZ1elRyUFI0NTZ2c2hQR3RzUVc4MnF3Y2lyN1RwU2VIVkY4blRmNzRqdUFyVzNUYUdWajdxRjVSOHdndjFkdElHWVU?oc=5",
-          "published": "Wed, 16 Dec 2026 13:05:00 GMT"
-        },
         {
           "source": "google_news",
           "title": "Budderfly to invest $500M to finance and operate municipal energy upgrades - Utility Dive",
@@ -878,7 +796,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -947,12 +865,54 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "EcoConsult Product Owner",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "End User Automation Sales Executive",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "Senior Energy Engineer",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        },
+        {
+          "title": "End User Automation Sales Executive",
+          "state": "CO",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-21"
+        },
+        {
+          "title": "Functional Safety Consultant - Business Development Leader",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-21"
+        },
+        {
           "title": "OEM Drives Business Development Manager",
           "state": "",
           "segment": "Municipal",
           "tags": [
             "Municipal"
           ],
+          "postedDate": "2026-12-21"
+        },
+        {
+          "title": "Senior Global Pursuit Leader",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
           "postedDate": "2026-12-21"
         },
         {
@@ -979,94 +939,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-21"
-        },
-        {
-          "title": "AI Integration Leader",
-          "state": "MA",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "AI Integration Leader",
-          "state": "",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-21"
-        },
-        {
-          "title": "Senior Architect, Building Systems",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Senior Architect, Building Systems",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Industrial Automation - Cybersecurity Sales Consultant",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Associate Account Executive - Sustainability Software Sales",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Account Executive - Sustainability Software Sales",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Operations Data Privacy Lead",
-          "state": "MA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Sales Lead Development Representative \u2013 Sustainability Software",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Project Pricing L2 Business Process Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Global Strategic Account Executive \u2013 Hotel Segment",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
-        },
-        {
-          "title": "Transactional Pricing L2 Business Process Manager",
-          "state": "TX",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-20"
         }
       ],
       "patents": [],
@@ -1092,7 +964,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1263,7 +1135,15 @@
         }
       ],
       "activeBids": [],
-      "jobPostings": [],
+      "jobPostings": [
+        {
+          "title": "Power Distribution Equipment Assembler",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-22"
+        }
+      ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
@@ -1308,7 +1188,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1392,7 +1272,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1636,13 +1516,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-10-28"
-        },
-        {
-          "title": "Construction Permit Specialist",
-          "state": "VA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-10-28"
         }
       ],
       "patents": [],
@@ -1653,7 +1526,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1706,7 +1579,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1795,7 +1668,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2174,18 +2047,18 @@
           "postedDate": "2026-12-18"
         },
         {
-          "title": "Commercial HVAC Foreman",
-          "state": "CA",
+          "title": "Aircond Corporation",
+          "state": "NC",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-18"
+          "postedDate": "2026-12-17"
         },
         {
-          "title": "Boiler Combustion & Controls Technician",
-          "state": "CA",
+          "title": "Havel",
+          "state": "",
           "segment": "Other",
           "tags": [],
-          "postedDate": "2026-12-18"
+          "postedDate": "2026-12-17"
         }
       ],
       "patents": [],
@@ -2204,7 +2077,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2242,7 +2115,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2280,13 +2153,21 @@
       "jobPostings": [],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [],
+      "newsArticles": [
+        {
+          "source": "google_news",
+          "title": "OSU\u2019s energy plant fires up \u2013 3 years late and at least 100% over budget - The Business Journals",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1pFQVlmRGdDX0d5NG1Jc3ZDQkVaRHVRZHBicDRuOWJRcXNmbklrZU1tR1FJR1BJeDNFSk92V0dmMjJwWFpJVVFFcmpWNVJEbjNxNmhHT1ZuMjJkdkUzU1A3d2k2bndlTThsZHo3Qk1Cb1BZTG9KQjgzeTVnTHlHT21QWFcyM2g1SGxockRLTms0NGNZQkdB?oc=5\" target=\"_blank\">OSU\u2019s energy plant fire",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM1pFQVlmRGdDX0d5NG1Jc3ZDQkVaRHVRZHBicDRuOWJRcXNmbklrZU1tR1FJR1BJeDNFSk92V0dmMjJwWFpJVVFFcmpWNVJEbjNxNmhHT1ZuMjJkdkUzU1A3d2k2bndlTThsZHo3Qk1Cb1BZTG9KQjgzeTVnTHlHT21QWFcyM2g1SGxockRLTms0NGNZQkdB?oc=5",
+          "published": "Wed, 18 Nov 2026 08:00:00 GMT"
+        }
+      ],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2348,7 +2229,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2594,7 +2475,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2856,7 +2737,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-67031",
+          "id": "construction-88471",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
