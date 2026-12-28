@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "competitors": [
     {
       "name": "Johnson Controls",
@@ -96,11 +96,26 @@
       "activeBids": [],
       "jobPostings": [
         {
-          "title": "Material Coordinator, 3rd shift",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-26"
+          "title": "Production Electrician, 2nd shift",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-27"
+        },
+        {
+          "title": "Compressor Tester, 2nd shift",
+          "state": "",
+          "segment": "Schools",
+          "tags": [
+            "Schools",
+            "Healthcare",
+            "University"
+          ],
+          "postedDate": "2026-12-27"
         },
         {
           "title": "Senior PLC Engineer",
@@ -110,14 +125,7 @@
           "postedDate": "2026-12-26"
         },
         {
-          "title": "Team Leader, 2nd Shift",
-          "state": "PA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-26"
-        },
-        {
-          "title": "Wirier, 3rd Shift",
+          "title": "Wirier, 2nd Shift",
           "state": "PA",
           "segment": "Schools",
           "tags": [
@@ -125,6 +133,13 @@
             "Healthcare",
             "University"
           ],
+          "postedDate": "2026-12-26"
+        },
+        {
+          "title": "Team Leader, 2nd Shift",
+          "state": "PA",
+          "segment": "Other",
+          "tags": [],
           "postedDate": "2026-12-26"
         },
         {
@@ -201,38 +216,6 @@
             "University"
           ],
           "postedDate": "2026-12-25"
-        },
-        {
-          "title": "Controls Systems Engineer",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-25"
-        },
-        {
-          "title": "Production Supervisor",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-25"
-        },
-        {
-          "title": "Director - Quality & Reliability",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-25"
-        },
-        {
-          "title": "HVAC Controls Service Tech Team Leader",
-          "state": "TX",
-          "segment": "Schools",
-          "tags": [
-            "Schools",
-            "Healthcare",
-            "University"
-          ],
-          "postedDate": "2026-12-25"
         }
       ],
       "patents": [],
@@ -251,7 +234,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -351,6 +334,20 @@
       ],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Data Center/Chiller Technician",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        },
+        {
+          "title": "Field Service Technician",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        },
         {
           "title": "2027 Technical Sales Intern - Equipment",
           "state": "",
@@ -552,43 +549,17 @@
             "Healthcare"
           ],
           "postedDate": "2026-12-23"
-        },
-        {
-          "title": "Healthcare Account Executive - IN, MI, OH",
-          "state": "MI",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-23"
-        },
-        {
-          "title": "Healthcare Account Executive - IN, MI, OH",
-          "state": "MI",
-          "segment": "Healthcare",
-          "tags": [
-            "Healthcare"
-          ],
-          "postedDate": "2026-12-23"
         }
       ],
       "patents": [],
       "permitMentions": [],
-      "newsArticles": [
-        {
-          "source": "google_news",
-          "title": "ParaStruct Wins Tyrolean Innovation Award for Cement From Construction Waste - www.trendingtopics.eu",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBLWkFsUXVxTTVPVDl6dnZScnpNUHNyZ0gtU2VMZWlJSWdvNkdGWGhHa0xxZ29JNFdpdzh6RHJuUHNDcy1EaWpDbV90SWh3eTdhUFdreTBwWmJzNzY3clBKT2Vjdl9mUVdYMi0wOE5mcTRkNk10d0FPZDdmTTU?oc=5\" target=\"_blank\">ParaStruct Wins Tyrolean Innovation Award for Cement From Co",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLWkFsUXVxTTVPVDl6dnZScnpNUHNyZ0gtU2VMZWlJSWdvNkdGWGhHa0xxZ29JNFdpdzh6RHJuUHNDcy1EaWpDbV90SWh3eTdhUFdreTBwWmJzNzY3clBKT2Vjdl9mUVdYMi0wOE5mcTRkNk10d0FPZDdmTTU?oc=5",
-          "published": "Fri, 11 Dec 2026 08:00:00 GMT"
-        }
-      ],
+      "newsArticles": [],
       "lobbyingActivity": [],
       "texasContracts": [],
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -733,13 +704,6 @@
           "postedDate": "2026-12-19"
         },
         {
-          "title": "Construction Project Manager",
-          "state": "",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-18"
-        },
-        {
           "title": "Remote Operator - Energy Storage",
           "state": "MA",
           "segment": "Other",
@@ -796,6 +760,13 @@
           "postedDate": "2026-12-13"
         },
         {
+          "title": "Solar Electrician",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-12"
+        },
+        {
           "title": "Finanical Compliance Manager",
           "state": "MA",
           "segment": "Other",
@@ -843,13 +814,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-04"
-        },
-        {
-          "title": "Operations and Maintenance Technician - Renewable Natural Gas",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-02"
         }
       ],
       "patents": [],
@@ -857,17 +821,17 @@
       "newsArticles": [
         {
           "source": "google_news",
-          "title": "Ameresco and Klickitat Valley Health Announce Completion of Solar Carport and Ground Source Heat Pump Projects - Yahoo Finance",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRjLUQzeVRFZTd5czV0MkpZNTBYV3pzQXdjZ3dSZi1POV9SUDlHQV9VWWhGSk1WbDRUckZhTVRWUU1TVlRXcmFyUVFSZHQ5UGh6SUx4YmdlalJ3RHZ1elRyUFI0NTZ2c2hQR3RzUVc4MnF3Y2lyN1RwU2VIVkY4blRmNzRqdUFyVzNUYUdWajdxRjVSOHdndjFkdElHWVU?oc=5\" target=\"_blank\">Ameresco and",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRjLUQzeVRFZTd5czV0MkpZNTBYV3pzQXdjZ3dSZi1POV9SUDlHQV9VWWhGSk1WbDRUckZhTVRWUU1TVlRXcmFyUVFSZHQ5UGh6SUx4YmdlalJ3RHZ1elRyUFI0NTZ2c2hQR3RzUVc4MnF3Y2lyN1RwU2VIVkY4blRmNzRqdUFyVzNUYUdWajdxRjVSOHdndjFkdElHWVU?oc=5",
-          "published": "Wed, 16 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "source": "google_news",
           "title": "Budderfly to invest $500M to finance and operate municipal energy upgrades - Utility Dive",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5\" ",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnFzMnFzUjJXYkRVREV1bFYzRENVVnhMTkhoNUxFRTBXUDdLU2sweTZ0ZkhPcXdndmpxZG5jclF5d0t6ek5BcGVmb1VNUTJmQ0lIczV6REszOHdLanVPbFB5YWZrdldtbnFBYnFNMUJsZXRzNE9XLW5PUmxMQlRZdV9femJ3aWxiNTQ2Y3VBN2g2cDBWU2FkbXpnZFljYXMtM0NrTWRTdjdHVjMydC1yNkItV08?oc=5",
           "published": "Fri, 20 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "source": "google_news",
+          "title": "Ameresco and Klickitat Valley Health Announce Completion of Solar Carport and Ground Source Heat Pump Projects - Yahoo Finance",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRjLUQzeVRFZTd5czV0MkpZNTBYV3pzQXdjZ3dSZi1POV9SUDlHQV9VWWhGSk1WbDRUckZhTVRWUU1TVlRXcmFyUVFSZHQ5UGh6SUx4YmdlalJ3RHZ1elRyUFI0NTZ2c2hQR3RzUVc4MnF3Y2lyN1RwU2VIVkY4blRmNzRqdUFyVzNUYUdWajdxRjVSOHdndjFkdElHWVU?oc=5\" target=\"_blank\">Ameresco and",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnRjLUQzeVRFZTd5czV0MkpZNTBYV3pzQXdjZ3dSZi1POV9SUDlHQV9VWWhGSk1WbDRUckZhTVRWUU1TVlRXcmFyUVFSZHQ5UGh6SUx4YmdlalJ3RHZ1elRyUFI0NTZ2c2hQR3RzUVc4MnF3Y2lyN1RwU2VIVkY4blRmNzRqdUFyVzNUYUdWajdxRjVSOHdndjFkdElHWVU?oc=5",
+          "published": "Wed, 16 Dec 2026 08:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -875,7 +839,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -942,7 +906,29 @@
         }
       ],
       "activeBids": [],
-      "jobPostings": [],
+      "jobPostings": [
+        {
+          "title": "EOEM Regional Key Account Manager (Southeast)",
+          "state": "NC",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        },
+        {
+          "title": "Supply Chain Analytics & Planning Specialist",
+          "state": "MA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        },
+        {
+          "title": "Category Buyer",
+          "state": "TX",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        }
+      ],
       "patents": [],
       "permitMentions": [],
       "newsArticles": [
@@ -959,7 +945,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1154,13 +1140,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE4wdklzX0pBZl9GSUg3dlI2UUFRdU9OYTZCTmY3NDN5THFUYnJOd3A3YTZBNlpCN0hGLUJxR2pSQmtja1R2eTJnUkxEVi1UODAyYzZCb01hYUhnQnAxOGRFSFBMNjdMUEZNZHVGVEtXY0dpc0d6QlEtNDlDTXAzUQ?oc=5\" target=\"_blank\">Top 10: Building Energy Management Systems</a>&nbsp;&nbsp",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wdklzX0pBZl9GSUg3dlI2UUFRdU9OYTZCTmY3NDN5THFUYnJOd3A3YTZBNlpCN0hGLUJxR2pSQmtja1R2eTJnUkxEVi1UODAyYzZCb01hYUhnQnAxOGRFSFBMNjdMUEZNZHVGVEtXY0dpc0d6QlEtNDlDTXAzUQ?oc=5",
           "published": "Wed, 11 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "source": "google_news",
-          "title": "Building Automation System Market Size, Share, Trends 2036 - Future Market Insights",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxONHUzZ3R1UHFZYU5yWmJLa2kxVE40MERUb0E1VzhQYWhRSnp1SllWaTY1WTRJTDBZN190QnBNdWFkQm9pRWphX090ZllER2M0YnJTLTV0bXJMUURtN1IyMHpPcFVVSFdHLVdFc2pqeHZ5dThrUG1zc0tfdzBQSmN4VnRPYXFJUQ?oc=5\" target=\"_blank\">Building Automation System Market Size, Share",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONHUzZ3R1UHFZYU5yWmJLa2kxVE40MERUb0E1VzhQYWhRSnp1SllWaTY1WTRJTDBZN190QnBNdWFkQm9pRWphX090ZllER2M0YnJTLTV0bXJMUURtN1IyMHpPcFVVSFdHLVdFc2pqeHZ5dThrUG1zc0tfdzBQSmN4VnRPYXFJUQ?oc=5",
-          "published": "Thu, 29 Oct 2026 07:00:00 GMT"
         }
       ],
       "lobbyingActivity": [],
@@ -1168,7 +1147,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1234,7 +1213,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1494,7 +1473,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1547,7 +1526,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1636,7 +1615,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -1813,6 +1792,13 @@
       "activeBids": [],
       "jobPostings": [
         {
+          "title": "LAN/WAN Analyst DOW Skillbridge",
+          "state": "",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        },
+        {
           "title": "Forest Electric Corp.",
           "state": "NY",
           "segment": "Other",
@@ -1955,13 +1941,6 @@
           "postedDate": "2026-12-19"
         },
         {
-          "title": "Sr. Superintendent - Rigging",
-          "state": "NC",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-19"
-        },
-        {
           "title": "Southern Industrial Constructors, Inc.",
           "state": "",
           "segment": "Other",
@@ -2043,7 +2022,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2081,7 +2060,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2153,7 +2132,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2215,7 +2194,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2276,6 +2255,13 @@
       ],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "HVAC Controls Service Professional - CMTA Energy Solutions",
+          "state": "VA",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-28"
+        },
         {
           "title": "Marketing Coordinator",
           "state": "NY",
@@ -2428,13 +2414,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-16"
-        },
-        {
-          "title": "Commissioning Intern Summer 2027",
-          "state": "NY",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-14"
         }
       ],
       "patents": [],
@@ -2453,7 +2432,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
@@ -2488,6 +2467,13 @@
       "contractAwards": [],
       "activeBids": [],
       "jobPostings": [
+        {
+          "title": "Commissioning Lead",
+          "state": "OH",
+          "segment": "Other",
+          "tags": [],
+          "postedDate": "2026-12-27"
+        },
         {
           "title": "Commissioning Specialist, Senior",
           "state": "OH",
@@ -2690,13 +2676,6 @@
           "segment": "Other",
           "tags": [],
           "postedDate": "2026-12-13"
-        },
-        {
-          "title": "Senior Controls Engineer",
-          "state": "CA",
-          "segment": "Other",
-          "tags": [],
-          "postedDate": "2026-12-12"
         }
       ],
       "patents": [],
@@ -2707,7 +2686,7 @@
       "entityRegistrations": [],
       "constructionProjects": [
         {
-          "id": "construction-31956",
+          "id": "construction-68663",
           "title": "Healthcare construction remains vigorous to close out 2026",
           "agency": "Construction Dive",
           "type": "Construction Project",
